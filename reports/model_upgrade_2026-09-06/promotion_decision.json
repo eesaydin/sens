@@ -1,0 +1,20 @@
+{
+  "regional": {
+    "promote": false,
+    "status": "research_only",
+    "f1_superiority_established": false,
+    "ap_beats_legacy": true,
+    "ap_beats_rate_baseline": false,
+    "forward_alarm_fraction": 0.8571428571428571,
+    "reason": "No automatic promotion: reused evaluation and no established superiority with uncertainty; prospective validation is required."
+  },
+  "spatial": {
+    "promote": false,
+    "status": "research_only",
+    "f1_superiority_established": false,
+    "ap_beats_legacy": false,
+    "ap_beats_rate_baseline": true,
+    "forward_alarm_fraction": 0.0019148400100781054,
+    "reason": "No automatic promotion: reused evaluation and no established superiority with uncertainty; prospective validation is required."
+  }
+}

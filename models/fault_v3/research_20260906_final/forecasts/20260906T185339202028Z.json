@@ -1,0 +1,3864 @@
+{
+  "schema": "fault-v3.0",
+  "issued_at": "2026-09-06T18:53:39.076899+00:00",
+  "asof": "2026-09-06 18:53:38.920735+00:00",
+  "mode": "prospective",
+  "model": "fault-etas",
+  "fold": 2026,
+  "model_sha256": "657ad5647aa1a950c5ab0f2ec4b4e5577d0754cff879aad4f8d899d6b9e09256",
+  "prepared_sha256": "e3147f76c2f749927ea2de8ae7abc3f636beac42d72e4b4d96f21f08dcff7012",
+  "coverage_end_exclusive": "2026-09-06 18:51:00+00:00",
+  "coverage_lag_seconds": 158.920735,
+  "prepared": "/Users/enes/Desktop/sensv2/data/processed/fault_v3_20260906_final",
+  "region": {
+    "7": {
+      "p_raw": 0.02490234375,
+      "mc_interval": [
+        0.020556805860422567,
+        0.030138225869583788
+      ],
+      "expected_count": 0.02685546875,
+      "count_interval": [
+        0.0,
+        0.0
+      ],
+      "p_calibrated": 0.0670974536670889
+    },
+    "30": {
+      "p_raw": 0.095458984375,
+      "mc_interval": [
+        0.08683518681421823,
+        0.10484090135465152
+      ],
+      "expected_count": 0.1103515625,
+      "count_interval": [
+        0.0,
+        1.0
+      ],
+      "p_calibrated": 0.2842102459941193
+    }
+  },
+  "sections": {
+    "MMF-P00": {
+      "7": {
+        "p_raw": 0.0,
+        "mc_interval": [
+          0,
+          0.0009370118104075045
+        ],
+        "expected_count": 0.0,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "30": {
+        "p_raw": 0.0009765625,
+        "mc_interval": [
+          0.00037982342487907447,
+          0.002508483284336228
+        ],
+        "expected_count": 0.0009765625,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "MMF-P01": {
+      "7": {
+        "p_raw": 0.000244140625,
+        "mc_interval": [
+          4.3097006627367245e-05,
+          0.0013817385284820868
+        ],
+        "expected_count": 0.000244140625,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "30": {
+        "p_raw": 0.001220703125,
+        "mc_interval": [
+          0.0005215128976331922,
+          0.00285461753628406
+        ],
+        "expected_count": 0.001220703125,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "MMF-P02": {
+      "7": {
+        "p_raw": 0.000732421875,
+        "mc_interval": [
+          0.0002491155862584196,
+          0.0021513673982549333
+        ],
+        "expected_count": 0.000732421875,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "30": {
+        "p_raw": 0.0009765625,
+        "mc_interval": [
+          0.00037982342487907447,
+          0.002508483284336228
+        ],
+        "expected_count": 0.0009765625,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "MMF-P03": {
+      "7": {
+        "p_raw": 0.0,
+        "mc_interval": [
+          0,
+          0.0009370118104075045
+        ],
+        "expected_count": 0.0,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "30": {
+        "p_raw": 0.001953125,
+        "mc_interval": [
+          0.0009900060348712499,
+          0.0038495955731518506
+        ],
+        "expected_count": 0.001953125,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "MMF-P04": {
+      "7": {
+        "p_raw": 0.0,
+        "mc_interval": [
+          0,
+          0.0009370118104075045
+        ],
+        "expected_count": 0.0,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "30": {
+        "p_raw": 0.00048828125,
+        "mc_interval": [
+          0.00013391174162842654,
+          0.0017787475181829768
+        ],
+        "expected_count": 0.00048828125,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "MMF-P05": {
+      "7": {
+        "p_raw": 0.0,
+        "mc_interval": [
+          0,
+          0.0009370118104075045
+        ],
+        "expected_count": 0.0,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "30": {
+        "p_raw": 0.001220703125,
+        "mc_interval": [
+          0.0005215128976331922,
+          0.00285461753628406
+        ],
+        "expected_count": 0.001220703125,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "MMF-P06": {
+      "7": {
+        "p_raw": 0.0,
+        "mc_interval": [
+          0,
+          0.0009370118104075045
+        ],
+        "expected_count": 0.0,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "30": {
+        "p_raw": 0.0009765625,
+        "mc_interval": [
+          0.00037982342487907447,
+          0.002508483284336228
+        ],
+        "expected_count": 0.0009765625,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "MMF-P07": {
+      "7": {
+        "p_raw": 0.000732421875,
+        "mc_interval": [
+          0.0002491155862584196,
+          0.0021513673982549333
+        ],
+        "expected_count": 0.000732421875,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "30": {
+        "p_raw": 0.001708984375,
+        "mc_interval": [
+          0.0008280752471923774,
+          0.0035237026361287734
+        ],
+        "expected_count": 0.001708984375,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "MMF-P08": {
+      "7": {
+        "p_raw": 0.00048828125,
+        "mc_interval": [
+          0.00013391174162842654,
+          0.0017787475181829768
+        ],
+        "expected_count": 0.00048828125,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "30": {
+        "p_raw": 0.0009765625,
+        "mc_interval": [
+          0.00037982342487907447,
+          0.002508483284336228
+        ],
+        "expected_count": 0.0009765625,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "MMF-P09": {
+      "7": {
+        "p_raw": 0.0,
+        "mc_interval": [
+          0,
+          0.0009370118104075045
+        ],
+        "expected_count": 0.0,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "30": {
+        "p_raw": 0.001220703125,
+        "mc_interval": [
+          0.0005215128976331922,
+          0.00285461753628406
+        ],
+        "expected_count": 0.001220703125,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "MMF-P10": {
+      "7": {
+        "p_raw": 0.0,
+        "mc_interval": [
+          0,
+          0.0009370118104075045
+        ],
+        "expected_count": 0.0,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "30": {
+        "p_raw": 0.000244140625,
+        "mc_interval": [
+          4.3097006627367245e-05,
+          0.0013817385284820868
+        ],
+        "expected_count": 0.000244140625,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "MMF-P11": {
+      "7": {
+        "p_raw": 0.00048828125,
+        "mc_interval": [
+          0.00013391174162842654,
+          0.0017787475181829768
+        ],
+        "expected_count": 0.00048828125,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "30": {
+        "p_raw": 0.002197265625,
+        "mc_interval": [
+          0.0011564260934513234,
+          0.004170999239273727
+        ],
+        "expected_count": 0.002197265625,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "MMF-P12": {
+      "7": {
+        "p_raw": 0.000732421875,
+        "mc_interval": [
+          0.0002491155862584196,
+          0.0021513673982549333
+        ],
+        "expected_count": 0.000732421875,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "30": {
+        "p_raw": 0.002685546875,
+        "mc_interval": [
+          0.001500240691508911,
+          0.004802832090620038
+        ],
+        "expected_count": 0.002685546875,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "MMF-P13": {
+      "7": {
+        "p_raw": 0.000244140625,
+        "mc_interval": [
+          4.3097006627367245e-05,
+          0.0013817385284820868
+        ],
+        "expected_count": 0.000244140625,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "30": {
+        "p_raw": 0.001953125,
+        "mc_interval": [
+          0.0009900060348712499,
+          0.0038495955731518506
+        ],
+        "expected_count": 0.001953125,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "MMF-P14": {
+      "7": {
+        "p_raw": 0.00048828125,
+        "mc_interval": [
+          0.00013391174162842654,
+          0.0017787475181829768
+        ],
+        "expected_count": 0.00048828125,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "30": {
+        "p_raw": 0.00390625,
+        "mc_interval": [
+          0.002405902011024606,
+          0.00633628939461409
+        ],
+        "expected_count": 0.00439453125,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "MMF-P15": {
+      "7": {
+        "p_raw": 0.0009765625,
+        "mc_interval": [
+          0.00037982342487907447,
+          0.002508483284336228
+        ],
+        "expected_count": 0.0009765625,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "30": {
+        "p_raw": 0.003173828125,
+        "mc_interval": [
+          0.0018557694176316423,
+          0.005422950813901206
+        ],
+        "expected_count": 0.003662109375,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "MMF-P16": {
+      "7": {
+        "p_raw": 0.000244140625,
+        "mc_interval": [
+          4.3097006627367245e-05,
+          0.0013817385284820868
+        ],
+        "expected_count": 0.000244140625,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "30": {
+        "p_raw": 0.005126953125,
+        "mc_interval": [
+          0.003355838442910902,
+          0.007825471586237542
+        ],
+        "expected_count": 0.005126953125,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "MMF-P17": {
+      "7": {
+        "p_raw": 0.000732421875,
+        "mc_interval": [
+          0.0002491155862584196,
+          0.0021513673982549333
+        ],
+        "expected_count": 0.000732421875,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "30": {
+        "p_raw": 0.001953125,
+        "mc_interval": [
+          0.0009900060348712499,
+          0.0038495955731518506
+        ],
+        "expected_count": 0.001953125,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "MMF-P18": {
+      "7": {
+        "p_raw": 0.000244140625,
+        "mc_interval": [
+          4.3097006627367245e-05,
+          0.0013817385284820868
+        ],
+        "expected_count": 0.000244140625,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "30": {
+        "p_raw": 0.000732421875,
+        "mc_interval": [
+          0.0002491155862584196,
+          0.0021513673982549333
+        ],
+        "expected_count": 0.000732421875,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "MMF-P19": {
+      "7": {
+        "p_raw": 0.000244140625,
+        "mc_interval": [
+          4.3097006627367245e-05,
+          0.0013817385284820868
+        ],
+        "expected_count": 0.000244140625,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "30": {
+        "p_raw": 0.00048828125,
+        "mc_interval": [
+          0.00013391174162842654,
+          0.0017787475181829768
+        ],
+        "expected_count": 0.00048828125,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "MMF-P20": {
+      "7": {
+        "p_raw": 0.00048828125,
+        "mc_interval": [
+          0.00013391174162842654,
+          0.0017787475181829768
+        ],
+        "expected_count": 0.00048828125,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "30": {
+        "p_raw": 0.000732421875,
+        "mc_interval": [
+          0.0002491155862584196,
+          0.0021513673982549333
+        ],
+        "expected_count": 0.000732421875,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "MMF-P21": {
+      "7": {
+        "p_raw": 0.0009765625,
+        "mc_interval": [
+          0.00037982342487907447,
+          0.002508483284336228
+        ],
+        "expected_count": 0.0009765625,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "30": {
+        "p_raw": 0.001953125,
+        "mc_interval": [
+          0.0009900060348712499,
+          0.0038495955731518506
+        ],
+        "expected_count": 0.001953125,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "MMF-P22": {
+      "7": {
+        "p_raw": 0.0009765625,
+        "mc_interval": [
+          0.00037982342487907447,
+          0.002508483284336228
+        ],
+        "expected_count": 0.0009765625,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "30": {
+        "p_raw": 0.001708984375,
+        "mc_interval": [
+          0.0008280752471923774,
+          0.0035237026361287734
+        ],
+        "expected_count": 0.001708984375,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "MMF-P23": {
+      "7": {
+        "p_raw": 0.000732421875,
+        "mc_interval": [
+          0.0002491155862584196,
+          0.0021513673982549333
+        ],
+        "expected_count": 0.000732421875,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "30": {
+        "p_raw": 0.00146484375,
+        "mc_interval": [
+          0.0006715093755251915,
+          0.00319244478309401
+        ],
+        "expected_count": 0.00146484375,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "MMF-P24": {
+      "7": {
+        "p_raw": 0.0,
+        "mc_interval": [
+          0,
+          0.0009370118104075045
+        ],
+        "expected_count": 0.0,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "30": {
+        "p_raw": 0.001220703125,
+        "mc_interval": [
+          0.0005215128976331922,
+          0.00285461753628406
+        ],
+        "expected_count": 0.00146484375,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "MMF-P25": {
+      "7": {
+        "p_raw": 0.00048828125,
+        "mc_interval": [
+          0.00013391174162842654,
+          0.0017787475181829768
+        ],
+        "expected_count": 0.00048828125,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "30": {
+        "p_raw": 0.0009765625,
+        "mc_interval": [
+          0.00037982342487907447,
+          0.002508483284336228
+        ],
+        "expected_count": 0.0009765625,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "MMF-P26": {
+      "7": {
+        "p_raw": 0.000244140625,
+        "mc_interval": [
+          4.3097006627367245e-05,
+          0.0013817385284820868
+        ],
+        "expected_count": 0.000244140625,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "30": {
+        "p_raw": 0.00146484375,
+        "mc_interval": [
+          0.0006715093755251915,
+          0.00319244478309401
+        ],
+        "expected_count": 0.00146484375,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "MMF-P27": {
+      "7": {
+        "p_raw": 0.0,
+        "mc_interval": [
+          0,
+          0.0009370118104075045
+        ],
+        "expected_count": 0.0,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "30": {
+        "p_raw": 0.000244140625,
+        "mc_interval": [
+          4.3097006627367245e-05,
+          0.0013817385284820868
+        ],
+        "expected_count": 0.000244140625,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "off-fault": {
+      "7": {
+        "p_raw": 0.015869140625,
+        "mc_interval": [
+          0.012470583975154971,
+          0.02017496994087925
+        ],
+        "expected_count": 0.016357421875,
+        "count_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "30": {
+        "p_raw": 0.05859375,
+        "mc_interval": [
+          0.051806163499079905,
+          0.06620854223979547
+        ],
+        "expected_count": 0.065185546875,
+        "count_interval": [
+          0.0,
+          1.0
+        ]
+      }
+    }
+  },
+  "simulation_count": 4096,
+  "interpretation": "Experimental research forecasts; Monte Carlo intervals are sampling uncertainty, not total model uncertainty.",
+  "magnitude_definition": "AFAD preferred reported magnitude, type retained; not necessarily Mw",
+  "state": [
+    {
+      "id": "MMF-P00",
+      "windows": {
+        "30": {
+          "weighted_count": 1.6657937216260642e-12,
+          "effective_n": 1.1225651293089158,
+          "mean_depth_km": null,
+          "along_fault_x_km": null
+        },
+        "90": {
+          "weighted_count": 2.0557568694615156e-12,
+          "effective_n": 1.6110735480980296,
+          "mean_depth_km": null,
+          "along_fault_x_km": null
+        },
+        "365": {
+          "weighted_count": 0.7103968082749011,
+          "effective_n": 1.0592072809533124,
+          "mean_depth_km": 7.162789737721584,
+          "along_fault_x_km": -3.99222534947436
+        }
+      },
+      "gnss": [
+        {
+          "station": "IPSA",
+          "age_days": 4476.787256027025,
+          "coverage_90d": 0.0,
+          "longitude": 26.379783390499995,
+          "latitude": 40.9175337261,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2014-06-05 00:00:00+00:00",
+          "distance_km": 44.849138698050034
+        },
+        {
+          "station": "CAN1",
+          "age_days": 950.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 26.411127241500026,
+          "latitude": 40.14762126,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2024-01-30 00:00:00+00:00",
+          "distance_km": 44.982017247552285
+        },
+        {
+          "station": "IPS1",
+          "age_days": 3963.7872560270257,
+          "coverage_90d": 0.0,
+          "longitude": 26.385509101399975,
+          "latitude": 40.9214662302,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2015-10-31 00:00:00+00:00",
+          "distance_km": 45.10190409766525
+        },
+        {
+          "station": "IPS4",
+          "age_days": 950.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 26.385262401299997,
+          "latitude": 40.9219252924,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2024-01-30 00:00:00+00:00",
+          "distance_km": 45.15684706181066
+        }
+      ],
+      "evidence": "catalog and station observations; not mechanical stress",
+      "completeness": {
+        "status": "insufficient",
+        "n": 1,
+        "mc": null,
+        "b": null
+      },
+      "small_event_indicators_available": false,
+      "count_interpretation": "Raw observed counts; detection changes may dominate when completeness is unavailable.",
+      "literature": {
+        "source_id": "TRCF045",
+        "slip_rate_mm_year_range": [
+          14.6,
+          26.3
+        ],
+        "interpretation": "parent-source literature range, not a measured current section slip rate",
+        "url": "https://seismofaults.eu/efsm20documentation"
+      },
+      "etas_residual": {
+        "magnitude_floor": 3.0,
+        "observed_weighted_count_30d": 1.9517737302954958e-213,
+        "expected_count_30d": 0.009765625,
+        "difference": -0.009765625,
+        "predictive_count_interval": [
+          0.0,
+          0.0
+        ],
+        "reference": "2026-08-07 18:53:38.920735+00:00",
+        "interpretation": "departure from previously conditioned ETAS, not a stress estimate"
+      }
+    },
+    {
+      "id": "MMF-P01",
+      "windows": {
+        "30": {
+          "weighted_count": 1.2131124654358404e-07,
+          "effective_n": 1.9552430007947994,
+          "mean_depth_km": null,
+          "along_fault_x_km": null
+        },
+        "90": {
+          "weighted_count": 1.327070331246193e-07,
+          "effective_n": 2.30936344148337,
+          "mean_depth_km": null,
+          "along_fault_x_km": null
+        },
+        "365": {
+          "weighted_count": 0.2673233649767814,
+          "effective_n": 2.0406668898768716,
+          "mean_depth_km": 9.612196978380611,
+          "along_fault_x_km": -3.039570469479457
+        }
+      },
+      "gnss": [
+        {
+          "station": "IPSA",
+          "age_days": 4476.787256027025,
+          "coverage_90d": 0.0,
+          "longitude": 26.379783390499995,
+          "latitude": 40.9175337261,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2014-06-05 00:00:00+00:00",
+          "distance_km": 47.04517644439103
+        },
+        {
+          "station": "IPS1",
+          "age_days": 3963.7872560270257,
+          "coverage_90d": 0.0,
+          "longitude": 26.385509101399975,
+          "latitude": 40.9214662302,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2015-10-31 00:00:00+00:00",
+          "distance_km": 47.16577091168251
+        },
+        {
+          "station": "IPS4",
+          "age_days": 950.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 26.385262401299997,
+          "latitude": 40.9219252924,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2024-01-30 00:00:00+00:00",
+          "distance_km": 47.22014051938266
+        },
+        {
+          "station": "CAN1",
+          "age_days": 950.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 26.411127241500026,
+          "latitude": 40.14762126,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2024-01-30 00:00:00+00:00",
+          "distance_km": 50.6168010263068
+        }
+      ],
+      "evidence": "catalog and station observations; not mechanical stress",
+      "completeness": {
+        "status": "insufficient",
+        "n": 0,
+        "mc": null,
+        "b": null
+      },
+      "small_event_indicators_available": false,
+      "count_interpretation": "Raw observed counts; detection changes may dominate when completeness is unavailable.",
+      "literature": {
+        "source_id": "TRCF045",
+        "slip_rate_mm_year_range": [
+          14.6,
+          26.3
+        ],
+        "interpretation": "parent-source literature range, not a measured current section slip rate",
+        "url": "https://seismofaults.eu/efsm20documentation"
+      },
+      "etas_residual": {
+        "magnitude_floor": 3.0,
+        "observed_weighted_count_30d": 1.5947167143331777e-188,
+        "expected_count_30d": 0.01513671875,
+        "difference": -0.01513671875,
+        "predictive_count_interval": [
+          0.0,
+          0.0
+        ],
+        "reference": "2026-08-07 18:53:38.920735+00:00",
+        "interpretation": "departure from previously conditioned ETAS, not a stress estimate"
+      }
+    },
+    {
+      "id": "MMF-P02",
+      "windows": {
+        "30": {
+          "weighted_count": 0.0007796692752995991,
+          "effective_n": 1.174263688473881,
+          "mean_depth_km": null,
+          "along_fault_x_km": null
+        },
+        "90": {
+          "weighted_count": 0.0008164105317340992,
+          "effective_n": 1.286157637815539,
+          "mean_depth_km": null,
+          "along_fault_x_km": null
+        },
+        "365": {
+          "weighted_count": 0.3357262194602857,
+          "effective_n": 3.0324039423503333,
+          "mean_depth_km": 10.823212216551228,
+          "along_fault_x_km": 5.133004629680845
+        }
+      },
+      "gnss": [
+        {
+          "station": "IPS1",
+          "age_days": 3963.7872560270257,
+          "coverage_90d": 0.0,
+          "longitude": 26.385509101399975,
+          "latitude": 40.9214662302,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2015-10-31 00:00:00+00:00",
+          "distance_km": 50.61099623328374
+        },
+        {
+          "station": "IPSA",
+          "age_days": 4476.787256027025,
+          "coverage_90d": 0.0,
+          "longitude": 26.379783390499995,
+          "latitude": 40.9175337261,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2014-06-05 00:00:00+00:00",
+          "distance_km": 50.61457715621438
+        },
+        {
+          "station": "IPS4",
+          "age_days": 950.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 26.385262401299997,
+          "latitude": 40.9219252924,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2024-01-30 00:00:00+00:00",
+          "distance_km": 50.66273702291323
+        },
+        {
+          "station": "CAN1",
+          "age_days": 950.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 26.411127241500026,
+          "latitude": 40.14762126,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2024-01-30 00:00:00+00:00",
+          "distance_km": 57.84122408990052
+        }
+      ],
+      "evidence": "catalog and station observations; not mechanical stress",
+      "completeness": {
+        "status": "insufficient",
+        "n": 0,
+        "mc": null,
+        "b": null
+      },
+      "small_event_indicators_available": false,
+      "count_interpretation": "Raw observed counts; detection changes may dominate when completeness is unavailable.",
+      "literature": {
+        "source_id": "TRCF045",
+        "slip_rate_mm_year_range": [
+          14.6,
+          26.3
+        ],
+        "interpretation": "parent-source literature range, not a measured current section slip rate",
+        "url": "https://seismofaults.eu/efsm20documentation"
+      },
+      "etas_residual": {
+        "magnitude_floor": 3.0,
+        "observed_weighted_count_30d": 3.4173773253245e-166,
+        "expected_count_30d": 0.01318359375,
+        "difference": -0.01318359375,
+        "predictive_count_interval": [
+          0.0,
+          0.0
+        ],
+        "reference": "2026-08-07 18:53:38.920735+00:00",
+        "interpretation": "departure from previously conditioned ETAS, not a stress estimate"
+      }
+    },
+    {
+      "id": "MMF-P03",
+      "windows": {
+        "30": {
+          "weighted_count": 0.093123613694357,
+          "effective_n": 1.0727391211075672,
+          "mean_depth_km": 6.749131586643698,
+          "along_fault_x_km": 12.004830332333455
+        },
+        "90": {
+          "weighted_count": 0.10186561913881034,
+          "effective_n": 1.2796612010836248,
+          "mean_depth_km": 7.280294870134763,
+          "along_fault_x_km": 12.206306345292438
+        },
+        "365": {
+          "weighted_count": 1.595298238740855,
+          "effective_n": 4.870743870025312,
+          "mean_depth_km": 10.115495065679529,
+          "along_fault_x_km": 6.460326300921014
+        }
+      },
+      "gnss": [
+        {
+          "station": "IPS1",
+          "age_days": 3963.7872560270257,
+          "coverage_90d": 0.0,
+          "longitude": 26.385509101399975,
+          "latitude": 40.9214662302,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2015-10-31 00:00:00+00:00",
+          "distance_km": 54.70254224959026
+        },
+        {
+          "station": "IPS4",
+          "age_days": 950.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 26.385262401299997,
+          "latitude": 40.9219252924,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2024-01-30 00:00:00+00:00",
+          "distance_km": 54.750271775905624
+        },
+        {
+          "station": "IPSA",
+          "age_days": 4476.787256027025,
+          "coverage_90d": 0.0,
+          "longitude": 26.379783390499995,
+          "latitude": 40.9175337261,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2014-06-05 00:00:00+00:00",
+          "distance_km": 54.81797700930548
+        },
+        {
+          "station": "TEKR",
+          "age_days": 1210.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 27.496501533699984,
+          "latitude": 40.9583366602,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2023-05-15 00:00:00+00:00",
+          "distance_km": 63.28872214142629
+        }
+      ],
+      "evidence": "catalog and station observations; not mechanical stress",
+      "completeness": {
+        "status": "insufficient",
+        "n": 4,
+        "mc": null,
+        "b": null
+      },
+      "small_event_indicators_available": false,
+      "count_interpretation": "Raw observed counts; detection changes may dominate when completeness is unavailable.",
+      "literature": {
+        "source_id": "TRCF045",
+        "slip_rate_mm_year_range": [
+          14.6,
+          26.3
+        ],
+        "interpretation": "parent-source literature range, not a measured current section slip rate",
+        "url": "https://seismofaults.eu/efsm20documentation"
+      },
+      "etas_residual": {
+        "magnitude_floor": 3.0,
+        "observed_weighted_count_30d": 7.180374660887429e-147,
+        "expected_count_30d": 0.01171875,
+        "difference": -0.01171875,
+        "predictive_count_interval": [
+          0.0,
+          0.0
+        ],
+        "reference": "2026-08-07 18:53:38.920735+00:00",
+        "interpretation": "departure from previously conditioned ETAS, not a stress estimate"
+      }
+    },
+    {
+      "id": "MMF-P04",
+      "windows": {
+        "30": {
+          "weighted_count": 0.2505736199327765,
+          "effective_n": 1.0888223414013507,
+          "mean_depth_km": 6.750157573758321,
+          "along_fault_x_km": 2.346148560026069
+        },
+        "90": {
+          "weighted_count": 0.3517098120587318,
+          "effective_n": 1.9870681925982971,
+          "mean_depth_km": 7.687659993592706,
+          "along_fault_x_km": 4.061119955579751
+        },
+        "365": {
+          "weighted_count": 2.1163745079198746,
+          "effective_n": 6.387839815118113,
+          "mean_depth_km": 9.520119949482593,
+          "along_fault_x_km": -1.6214107451691027
+        }
+      },
+      "gnss": [
+        {
+          "station": "TEKR",
+          "age_days": 1210.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 27.496501533699984,
+          "latitude": 40.9583366602,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2023-05-15 00:00:00+00:00",
+          "distance_km": 53.492854678873314
+        },
+        {
+          "station": "IPS1",
+          "age_days": 3963.7872560270257,
+          "coverage_90d": 0.0,
+          "longitude": 26.385509101399975,
+          "latitude": 40.9214662302,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2015-10-31 00:00:00+00:00",
+          "distance_km": 59.679729869389945
+        },
+        {
+          "station": "IPS4",
+          "age_days": 950.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 26.385262401299997,
+          "latitude": 40.9219252924,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2024-01-30 00:00:00+00:00",
+          "distance_km": 59.72276463310891
+        },
+        {
+          "station": "IPSA",
+          "age_days": 4476.787256027025,
+          "coverage_90d": 0.0,
+          "longitude": 26.379783390499995,
+          "latitude": 40.9175337261,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2014-06-05 00:00:00+00:00",
+          "distance_km": 59.890284609955586
+        }
+      ],
+      "evidence": "catalog and station observations; not mechanical stress",
+      "completeness": {
+        "status": "insufficient",
+        "n": 4,
+        "mc": null,
+        "b": null
+      },
+      "small_event_indicators_available": false,
+      "count_interpretation": "Raw observed counts; detection changes may dominate when completeness is unavailable.",
+      "literature": {
+        "source_id": "TRCF045",
+        "slip_rate_mm_year_range": [
+          14.6,
+          26.3
+        ],
+        "interpretation": "parent-source literature range, not a measured current section slip rate",
+        "url": "https://seismofaults.eu/efsm20documentation"
+      },
+      "etas_residual": {
+        "magnitude_floor": 3.0,
+        "observed_weighted_count_30d": 3.070603221683862e-129,
+        "expected_count_30d": 0.0146484375,
+        "difference": -0.0146484375,
+        "predictive_count_interval": [
+          0.0,
+          0.0
+        ],
+        "reference": "2026-08-07 18:53:38.920735+00:00",
+        "interpretation": "departure from previously conditioned ETAS, not a stress estimate"
+      }
+    },
+    {
+      "id": "MMF-P05",
+      "windows": {
+        "30": {
+          "weighted_count": 0.30184739189246684,
+          "effective_n": 1.7536703250276873,
+          "mean_depth_km": 6.80745525610271,
+          "along_fault_x_km": -2.8591811553123887
+        },
+        "90": {
+          "weighted_count": 0.5371433749185943,
+          "effective_n": 3.655384840463323,
+          "mean_depth_km": 8.054476470837988,
+          "along_fault_x_km": -0.14528454239571587
+        },
+        "365": {
+          "weighted_count": 1.4936163857990394,
+          "effective_n": 11.175174530431729,
+          "mean_depth_km": 8.339399225508824,
+          "along_fault_x_km": -1.1940189969014137
+        }
+      },
+      "gnss": [
+        {
+          "station": "TEKR",
+          "age_days": 1210.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 27.496501533699984,
+          "latitude": 40.9583366602,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2023-05-15 00:00:00+00:00",
+          "distance_km": 43.982161450743874
+        },
+        {
+          "station": "IPS1",
+          "age_days": 3963.7872560270257,
+          "coverage_90d": 0.0,
+          "longitude": 26.385509101399975,
+          "latitude": 40.9214662302,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2015-10-31 00:00:00+00:00",
+          "distance_km": 66.26561916189254
+        },
+        {
+          "station": "IPS4",
+          "age_days": 950.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 26.385262401299997,
+          "latitude": 40.9219252924,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2024-01-30 00:00:00+00:00",
+          "distance_km": 66.30425234938745
+        },
+        {
+          "station": "IPSA",
+          "age_days": 4476.787256027025,
+          "coverage_90d": 0.0,
+          "longitude": 26.379783390499995,
+          "latitude": 40.9175337261,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2014-06-05 00:00:00+00:00",
+          "distance_km": 66.54769254746532
+        }
+      ],
+      "evidence": "catalog and station observations; not mechanical stress",
+      "completeness": {
+        "status": "insufficient",
+        "n": 0,
+        "mc": null,
+        "b": null
+      },
+      "small_event_indicators_available": false,
+      "count_interpretation": "Raw observed counts; detection changes may dominate when completeness is unavailable.",
+      "literature": {
+        "source_id": "TRCF045",
+        "slip_rate_mm_year_range": [
+          14.6,
+          26.3
+        ],
+        "interpretation": "parent-source literature range, not a measured current section slip rate",
+        "url": "https://seismofaults.eu/efsm20documentation"
+      },
+      "etas_residual": {
+        "magnitude_floor": 3.0,
+        "observed_weighted_count_30d": 2.4543222349764173e-112,
+        "expected_count_30d": 0.01025390625,
+        "difference": -0.01025390625,
+        "predictive_count_interval": [
+          0.0,
+          0.0
+        ],
+        "reference": "2026-08-07 18:53:38.920735+00:00",
+        "interpretation": "departure from previously conditioned ETAS, not a stress estimate"
+      }
+    },
+    {
+      "id": "MMF-P06",
+      "windows": {
+        "30": {
+          "weighted_count": 0.1430966794266297,
+          "effective_n": 1.8209532742762033,
+          "mean_depth_km": 6.946502054618818,
+          "along_fault_x_km": 0.01936074908629299
+        },
+        "90": {
+          "weighted_count": 1.3522802347133585,
+          "effective_n": 6.654924416341678,
+          "mean_depth_km": 10.02479324011157,
+          "along_fault_x_km": 7.390294303684986
+        },
+        "365": {
+          "weighted_count": 5.17478843975254,
+          "effective_n": 23.663545628935342,
+          "mean_depth_km": 9.49104922279183,
+          "along_fault_x_km": 8.633056198145688
+        }
+      },
+      "gnss": [
+        {
+          "station": "TEKR",
+          "age_days": 1210.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 27.496501533699984,
+          "latitude": 40.9583366602,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2023-05-15 00:00:00+00:00",
+          "distance_km": 35.019152175475384
+        },
+        {
+          "station": "IPS1",
+          "age_days": 3963.7872560270257,
+          "coverage_90d": 0.0,
+          "longitude": 26.385509101399975,
+          "latitude": 40.9214662302,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2015-10-31 00:00:00+00:00",
+          "distance_km": 73.99872623401468
+        },
+        {
+          "station": "IPS4",
+          "age_days": 950.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 26.385262401299997,
+          "latitude": 40.9219252924,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2024-01-30 00:00:00+00:00",
+          "distance_km": 74.03365586922166
+        },
+        {
+          "station": "IPSA",
+          "age_days": 4476.787256027025,
+          "coverage_90d": 0.0,
+          "longitude": 26.379783390499995,
+          "latitude": 40.9175337261,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2014-06-05 00:00:00+00:00",
+          "distance_km": 74.33228946809609
+        }
+      ],
+      "evidence": "catalog and station observations; not mechanical stress",
+      "completeness": {
+        "status": "insufficient",
+        "n": 7,
+        "mc": null,
+        "b": null
+      },
+      "small_event_indicators_available": false,
+      "count_interpretation": "Raw observed counts; detection changes may dominate when completeness is unavailable.",
+      "literature": {
+        "source_id": "TRCF045",
+        "slip_rate_mm_year_range": [
+          14.6,
+          26.3
+        ],
+        "interpretation": "parent-source literature range, not a measured current section slip rate",
+        "url": "https://seismofaults.eu/efsm20documentation"
+      },
+      "etas_residual": {
+        "magnitude_floor": 3.0,
+        "observed_weighted_count_30d": 6.11273675185925e-97,
+        "expected_count_30d": 0.01416015625,
+        "difference": -0.01416015625,
+        "predictive_count_interval": [
+          0.0,
+          0.0
+        ],
+        "reference": "2026-08-07 18:53:38.920735+00:00",
+        "interpretation": "departure from previously conditioned ETAS, not a stress estimate"
+      }
+    },
+    {
+      "id": "MMF-P07",
+      "windows": {
+        "30": {
+          "weighted_count": 0.47873643778722746,
+          "effective_n": 1.7958767427680458,
+          "mean_depth_km": 6.992194826749319,
+          "along_fault_x_km": 6.934132619689078
+        },
+        "90": {
+          "weighted_count": 5.664824215977825,
+          "effective_n": 18.51838324268553,
+          "mean_depth_km": 9.49745895119929,
+          "along_fault_x_km": 5.947947710788908
+        },
+        "365": {
+          "weighted_count": 20.656337460480756,
+          "effective_n": 66.09318117963514,
+          "mean_depth_km": 9.57442977521564,
+          "along_fault_x_km": 5.462053231538003
+        }
+      },
+      "gnss": [
+        {
+          "station": "TEKR",
+          "age_days": 1210.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 27.496501533699984,
+          "latitude": 40.9583366602,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2023-05-15 00:00:00+00:00",
+          "distance_km": 26.737535986321834
+        },
+        {
+          "station": "BNDR",
+          "age_days": 950.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 27.974946879000015,
+          "latitude": 40.3486532315,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2024-01-30 00:00:00+00:00",
+          "distance_km": 70.31322262396687
+        },
+        {
+          "station": "BAND",
+          "age_days": 4623.787256027025,
+          "coverage_90d": 0.0,
+          "longitude": 27.996711930900005,
+          "latitude": 40.3312261382,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2014-01-09 00:00:00+00:00",
+          "distance_km": 72.97202109987175
+        },
+        {
+          "station": "IPS1",
+          "age_days": 3963.7872560270257,
+          "coverage_90d": 0.0,
+          "longitude": 26.385509101399975,
+          "latitude": 40.9214662302,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2015-10-31 00:00:00+00:00",
+          "distance_km": 82.16910299454052
+        }
+      ],
+      "evidence": "catalog and station observations; not mechanical stress",
+      "completeness": {
+        "status": "insufficient",
+        "n": 42,
+        "mc": null,
+        "b": null
+      },
+      "small_event_indicators_available": false,
+      "count_interpretation": "Raw observed counts; detection changes may dominate when completeness is unavailable.",
+      "literature": {
+        "source_id": "TRCF045",
+        "slip_rate_mm_year_range": [
+          14.6,
+          26.3
+        ],
+        "interpretation": "parent-source literature range, not a measured current section slip rate",
+        "url": "https://seismofaults.eu/efsm20documentation"
+      },
+      "etas_residual": {
+        "magnitude_floor": 3.0,
+        "observed_weighted_count_30d": 2.0402798713860053e-83,
+        "expected_count_30d": 0.01806640625,
+        "difference": -0.01806640625,
+        "predictive_count_interval": [
+          0.0,
+          0.0
+        ],
+        "reference": "2026-08-07 18:53:38.920735+00:00",
+        "interpretation": "departure from previously conditioned ETAS, not a stress estimate"
+      }
+    },
+    {
+      "id": "MMF-P08",
+      "windows": {
+        "30": {
+          "weighted_count": 1.5439800265144041,
+          "effective_n": 4.234232686888387,
+          "mean_depth_km": 7.058626384950355,
+          "along_fault_x_km": 4.0153133998042625
+        },
+        "90": {
+          "weighted_count": 9.020161764516999,
+          "effective_n": 25.49263149275184,
+          "mean_depth_km": 9.388312288458998,
+          "along_fault_x_km": 0.29037762270357076
+        },
+        "365": {
+          "weighted_count": 31.681196640876674,
+          "effective_n": 88.518483488054,
+          "mean_depth_km": 9.685737801358623,
+          "along_fault_x_km": -0.016456202957624608
+        }
+      },
+      "gnss": [
+        {
+          "station": "TEKR",
+          "age_days": 1210.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 27.496501533699984,
+          "latitude": 40.9583366602,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2023-05-15 00:00:00+00:00",
+          "distance_km": 20.247272550507116
+        },
+        {
+          "station": "BNDR",
+          "age_days": 950.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 27.974946879000015,
+          "latitude": 40.3486532315,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2024-01-30 00:00:00+00:00",
+          "distance_km": 65.52876487596784
+        },
+        {
+          "station": "BAND",
+          "age_days": 4623.787256027025,
+          "coverage_90d": 0.0,
+          "longitude": 27.996711930900005,
+          "latitude": 40.3312261382,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2014-01-09 00:00:00+00:00",
+          "distance_km": 68.20438135603646
+        },
+        {
+          "station": "SLVR",
+          "age_days": 1210.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 28.24847247859998,
+          "latitude": 41.0760829273,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2023-05-15 00:00:00+00:00",
+          "distance_km": 75.10762764735098
+        }
+      ],
+      "evidence": "catalog and station observations; not mechanical stress",
+      "completeness": {
+        "status": "insufficient",
+        "n": 77,
+        "mc": null,
+        "b": null
+      },
+      "small_event_indicators_available": false,
+      "count_interpretation": "Raw observed counts; detection changes may dominate when completeness is unavailable.",
+      "literature": {
+        "source_id": "TRCF045",
+        "slip_rate_mm_year_range": [
+          14.6,
+          26.3
+        ],
+        "interpretation": "parent-source literature range, not a measured current section slip rate",
+        "url": "https://seismofaults.eu/efsm20documentation"
+      },
+      "etas_residual": {
+        "magnitude_floor": 3.0,
+        "observed_weighted_count_30d": 6.524867603338138e-71,
+        "expected_count_30d": 0.0107421875,
+        "difference": -0.0107421875,
+        "predictive_count_interval": [
+          0.0,
+          0.0
+        ],
+        "reference": "2026-08-07 18:53:38.920735+00:00",
+        "interpretation": "departure from previously conditioned ETAS, not a stress estimate"
+      }
+    },
+    {
+      "id": "MMF-P09",
+      "windows": {
+        "30": {
+          "weighted_count": 2.305017462289223,
+          "effective_n": 7.993773917993592,
+          "mean_depth_km": 7.941099355839909,
+          "along_fault_x_km": 2.4803250399490695
+        },
+        "90": {
+          "weighted_count": 6.9850585621408765,
+          "effective_n": 24.25233138893947,
+          "mean_depth_km": 9.361579384924983,
+          "along_fault_x_km": -3.0323533253768247
+        },
+        "365": {
+          "weighted_count": 24.101193099925755,
+          "effective_n": 82.12723333285558,
+          "mean_depth_km": 9.443209749214105,
+          "along_fault_x_km": -3.149717066390471
+        }
+      },
+      "gnss": [
+        {
+          "station": "TEKR",
+          "age_days": 1210.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 27.496501533699984,
+          "latitude": 40.9583366602,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2023-05-15 00:00:00+00:00",
+          "distance_km": 18.527153588528837
+        },
+        {
+          "station": "BNDR",
+          "age_days": 950.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 27.974946879000015,
+          "latitude": 40.3486532315,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2024-01-30 00:00:00+00:00",
+          "distance_km": 60.997069000998394
+        },
+        {
+          "station": "BAND",
+          "age_days": 4623.787256027025,
+          "coverage_90d": 0.0,
+          "longitude": 27.996711930900005,
+          "latitude": 40.3312261382,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2014-01-09 00:00:00+00:00",
+          "distance_km": 63.642133312313156
+        },
+        {
+          "station": "SLVR",
+          "age_days": 1210.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 28.24847247859998,
+          "latitude": 41.0760829273,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2023-05-15 00:00:00+00:00",
+          "distance_km": 65.4550550909401
+        }
+      ],
+      "evidence": "catalog and station observations; not mechanical stress",
+      "completeness": {
+        "status": "insufficient",
+        "n": 47,
+        "mc": null,
+        "b": null
+      },
+      "small_event_indicators_available": false,
+      "count_interpretation": "Raw observed counts; detection changes may dominate when completeness is unavailable.",
+      "literature": {
+        "source_id": "TRCF045",
+        "slip_rate_mm_year_range": [
+          14.6,
+          26.3
+        ],
+        "interpretation": "parent-source literature range, not a measured current section slip rate",
+        "url": "https://seismofaults.eu/efsm20documentation"
+      },
+      "etas_residual": {
+        "magnitude_floor": 3.0,
+        "observed_weighted_count_30d": 7.282005666923765e-59,
+        "expected_count_30d": 0.015625,
+        "difference": -0.015625,
+        "predictive_count_interval": [
+          0.0,
+          0.0
+        ],
+        "reference": "2026-08-07 18:53:38.920735+00:00",
+        "interpretation": "departure from previously conditioned ETAS, not a stress estimate"
+      }
+    },
+    {
+      "id": "MMF-P10",
+      "windows": {
+        "30": {
+          "weighted_count": 2.6795825971827427,
+          "effective_n": 7.251456537499323,
+          "mean_depth_km": 8.360409130706133,
+          "along_fault_x_km": 0.3065291142065397
+        },
+        "90": {
+          "weighted_count": 6.089663988756956,
+          "effective_n": 18.483362396785715,
+          "mean_depth_km": 8.095889656432517,
+          "along_fault_x_km": 2.2206826115421245
+        },
+        "365": {
+          "weighted_count": 19.278179508727074,
+          "effective_n": 60.185503257060375,
+          "mean_depth_km": 8.239919069680836,
+          "along_fault_x_km": 1.995450624254711
+        }
+      },
+      "gnss": [
+        {
+          "station": "TEKR",
+          "age_days": 1210.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 27.496501533699984,
+          "latitude": 40.9583366602,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2023-05-15 00:00:00+00:00",
+          "distance_km": 22.87702900092679
+        },
+        {
+          "station": "SLVR",
+          "age_days": 1210.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 28.24847247859998,
+          "latitude": 41.0760829273,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2023-05-15 00:00:00+00:00",
+          "distance_km": 56.420962071421975
+        },
+        {
+          "station": "BNDR",
+          "age_days": 950.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 27.974946879000015,
+          "latitude": 40.3486532315,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2024-01-30 00:00:00+00:00",
+          "distance_km": 56.62622155850355
+        },
+        {
+          "station": "BAND",
+          "age_days": 4623.787256027025,
+          "coverage_90d": 0.0,
+          "longitude": 27.996711930900005,
+          "latitude": 40.3312261382,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2014-01-09 00:00:00+00:00",
+          "distance_km": 59.18149906991693
+        }
+      ],
+      "evidence": "catalog and station observations; not mechanical stress",
+      "completeness": {
+        "status": "insufficient",
+        "n": 40,
+        "mc": null,
+        "b": null
+      },
+      "small_event_indicators_available": false,
+      "count_interpretation": "Raw observed counts; detection changes may dominate when completeness is unavailable.",
+      "literature": {
+        "source_id": "TRCF045",
+        "slip_rate_mm_year_range": [
+          14.6,
+          26.3
+        ],
+        "interpretation": "parent-source literature range, not a measured current section slip rate",
+        "url": "https://seismofaults.eu/efsm20documentation"
+      },
+      "etas_residual": {
+        "magnitude_floor": 3.0,
+        "observed_weighted_count_30d": 8.955154779092112e-48,
+        "expected_count_30d": 0.01416015625,
+        "difference": -0.01416015625,
+        "predictive_count_interval": [
+          0.0,
+          0.0
+        ],
+        "reference": "2026-08-07 18:53:38.920735+00:00",
+        "interpretation": "departure from previously conditioned ETAS, not a stress estimate"
+      }
+    },
+    {
+      "id": "MMF-P11",
+      "windows": {
+        "30": {
+          "weighted_count": 2.0414414259815112,
+          "effective_n": 6.707774924922373,
+          "mean_depth_km": 8.089264345844688,
+          "along_fault_x_km": -6.164186383359949
+        },
+        "90": {
+          "weighted_count": 6.710118665895167,
+          "effective_n": 19.287986011285344,
+          "mean_depth_km": 8.121732164490508,
+          "along_fault_x_km": -1.2173149034578536
+        },
+        "365": {
+          "weighted_count": 37.89669753673985,
+          "effective_n": 128.20828369198307,
+          "mean_depth_km": 7.8655078895697415,
+          "along_fault_x_km": 4.024836799737022
+        }
+      },
+      "gnss": [
+        {
+          "station": "TEKR",
+          "age_days": 1210.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 27.496501533699984,
+          "latitude": 40.9583366602,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2023-05-15 00:00:00+00:00",
+          "distance_km": 30.36678844655576
+        },
+        {
+          "station": "SLVR",
+          "age_days": 1210.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 28.24847247859998,
+          "latitude": 41.0760829273,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2023-05-15 00:00:00+00:00",
+          "distance_km": 48.069982712020895
+        },
+        {
+          "station": "BNDR",
+          "age_days": 950.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 27.974946879000015,
+          "latitude": 40.3486532315,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2024-01-30 00:00:00+00:00",
+          "distance_km": 53.265430151707385
+        },
+        {
+          "station": "BAND",
+          "age_days": 4623.787256027025,
+          "coverage_90d": 0.0,
+          "longitude": 27.996711930900005,
+          "latitude": 40.3312261382,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2014-01-09 00:00:00+00:00",
+          "distance_km": 55.652646219973214
+        }
+      ],
+      "evidence": "catalog and station observations; not mechanical stress",
+      "completeness": {
+        "status": "insufficient",
+        "n": 71,
+        "mc": null,
+        "b": null
+      },
+      "small_event_indicators_available": false,
+      "count_interpretation": "Raw observed counts; detection changes may dominate when completeness is unavailable.",
+      "literature": {
+        "source_id": "TRCF045",
+        "slip_rate_mm_year_range": [
+          14.6,
+          26.3
+        ],
+        "interpretation": "parent-source literature range, not a measured current section slip rate",
+        "url": "https://seismofaults.eu/efsm20documentation"
+      },
+      "etas_residual": {
+        "magnitude_floor": 3.0,
+        "observed_weighted_count_30d": 4.1628814000466477e-38,
+        "expected_count_30d": 0.0185546875,
+        "difference": -0.0185546875,
+        "predictive_count_interval": [
+          0.0,
+          0.0
+        ],
+        "reference": "2026-08-07 18:53:38.920735+00:00",
+        "interpretation": "departure from previously conditioned ETAS, not a stress estimate"
+      }
+    },
+    {
+      "id": "MMF-P12",
+      "windows": {
+        "30": {
+          "weighted_count": 1.2900840596724876,
+          "effective_n": 5.411568845195712,
+          "mean_depth_km": 8.276666931426792,
+          "along_fault_x_km": 5.834628272573462
+        },
+        "90": {
+          "weighted_count": 6.507240597096028,
+          "effective_n": 21.40994218560158,
+          "mean_depth_km": 7.954121929893287,
+          "along_fault_x_km": 0.8947255179887855
+        },
+        "365": {
+          "weighted_count": 59.013437369865045,
+          "effective_n": 160.9569258684023,
+          "mean_depth_km": 7.747692488683405,
+          "along_fault_x_km": 1.42343221563961
+        }
+      },
+      "gnss": [
+        {
+          "station": "TEKR",
+          "age_days": 1210.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 27.496501533699984,
+          "latitude": 40.9583366602,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2023-05-15 00:00:00+00:00",
+          "distance_km": 39.19263135846946
+        },
+        {
+          "station": "SLVR",
+          "age_days": 1210.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 28.24847247859998,
+          "latitude": 41.0760829273,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2023-05-15 00:00:00+00:00",
+          "distance_km": 40.80210203213926
+        },
+        {
+          "station": "BNDR",
+          "age_days": 950.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 27.974946879000015,
+          "latitude": 40.3486532315,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2024-01-30 00:00:00+00:00",
+          "distance_km": 51.20005244691543
+        },
+        {
+          "station": "BAND",
+          "age_days": 4623.787256027025,
+          "coverage_90d": 0.0,
+          "longitude": 27.996711930900005,
+          "latitude": 40.3312261382,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2014-01-09 00:00:00+00:00",
+          "distance_km": 53.327168018330966
+        }
+      ],
+      "evidence": "catalog and station observations; not mechanical stress",
+      "completeness": {
+        "status": "estimated",
+        "n": 102,
+        "mc": 1.6,
+        "b": 0.8613010600295269,
+        "b_interval": [
+          0.6941492948726444,
+          1.0284528251864093
+        ],
+        "ks_p": 0.31,
+        "method": "Mizrahi discrete GR KS; 200 simulations; uncertainty is sampling only"
+      },
+      "small_event_indicators_available": true,
+      "count_interpretation": "Raw observed counts; detection changes may dominate when completeness is unavailable.",
+      "literature": {
+        "source_id": "TRCF045",
+        "slip_rate_mm_year_range": [
+          14.6,
+          26.3
+        ],
+        "interpretation": "parent-source literature range, not a measured current section slip rate",
+        "url": "https://seismofaults.eu/efsm20documentation"
+      },
+      "etas_residual": {
+        "magnitude_floor": 3.0,
+        "observed_weighted_count_30d": 7.959577938382944e-30,
+        "expected_count_30d": 0.02099609375,
+        "difference": -0.02099609375,
+        "predictive_count_interval": [
+          0.0,
+          0.0
+        ],
+        "reference": "2026-08-07 18:53:38.920735+00:00",
+        "interpretation": "departure from previously conditioned ETAS, not a stress estimate"
+      }
+    },
+    {
+      "id": "MMF-P13",
+      "windows": {
+        "30": {
+          "weighted_count": 2.5952426688572214,
+          "effective_n": 6.925453022209426,
+          "mean_depth_km": 9.27073046142972,
+          "along_fault_x_km": 1.7824660172179105
+        },
+        "90": {
+          "weighted_count": 7.530153941605194,
+          "effective_n": 22.116640258515094,
+          "mean_depth_km": 8.009686879297622,
+          "along_fault_x_km": 0.4594365518206816
+        },
+        "365": {
+          "weighted_count": 54.18974587507128,
+          "effective_n": 162.71827237392355,
+          "mean_depth_km": 7.9692760839606995,
+          "along_fault_x_km": -3.5364066917126484
+        }
+      },
+      "gnss": [
+        {
+          "station": "SLVR",
+          "age_days": 1210.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 28.24847247859998,
+          "latitude": 41.0760829273,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2023-05-15 00:00:00+00:00",
+          "distance_km": 34.94847557999791
+        },
+        {
+          "station": "TEKR",
+          "age_days": 1210.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 27.496501533699984,
+          "latitude": 40.9583366602,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2023-05-15 00:00:00+00:00",
+          "distance_km": 48.48586898329525
+        },
+        {
+          "station": "BNDR",
+          "age_days": 950.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 27.974946879000015,
+          "latitude": 40.3486532315,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2024-01-30 00:00:00+00:00",
+          "distance_km": 51.00575913689053
+        },
+        {
+          "station": "BAND",
+          "age_days": 4623.787256027025,
+          "coverage_90d": 0.0,
+          "longitude": 27.996711930900005,
+          "latitude": 40.3312261382,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2014-01-09 00:00:00+00:00",
+          "distance_km": 52.783740532541074
+        }
+      ],
+      "evidence": "catalog and station observations; not mechanical stress",
+      "completeness": {
+        "status": "insufficient_tail",
+        "n": 128,
+        "mc": null,
+        "b": null
+      },
+      "small_event_indicators_available": false,
+      "count_interpretation": "Raw observed counts; detection changes may dominate when completeness is unavailable.",
+      "literature": {
+        "source_id": "TRCF045",
+        "slip_rate_mm_year_range": [
+          14.6,
+          26.3
+        ],
+        "interpretation": "parent-source literature range, not a measured current section slip rate",
+        "url": "https://seismofaults.eu/efsm20documentation"
+      },
+      "etas_residual": {
+        "magnitude_floor": 3.0,
+        "observed_weighted_count_30d": 1.0566791427840647e-21,
+        "expected_count_30d": 0.03857421875,
+        "difference": -0.03857421875,
+        "predictive_count_interval": [
+          0.0,
+          1.0
+        ],
+        "reference": "2026-08-07 18:53:38.920735+00:00",
+        "interpretation": "departure from previously conditioned ETAS, not a stress estimate"
+      }
+    },
+    {
+      "id": "MMF-P14",
+      "windows": {
+        "30": {
+          "weighted_count": 2.0730369498868533,
+          "effective_n": 6.08595278404665,
+          "mean_depth_km": 9.81260466435549,
+          "along_fault_x_km": -5.581558076267093
+        },
+        "90": {
+          "weighted_count": 6.024897168845802,
+          "effective_n": 18.044305241571802,
+          "mean_depth_km": 8.652323663125664,
+          "along_fault_x_km": -3.011126385236816
+        },
+        "365": {
+          "weighted_count": 24.706093731758543,
+          "effective_n": 80.1497740512878,
+          "mean_depth_km": 8.713073126736075,
+          "along_fault_x_km": -3.007355242170722
+        }
+      },
+      "gnss": [
+        {
+          "station": "SLVR",
+          "age_days": 1210.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 28.24847247859998,
+          "latitude": 41.0760829273,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2023-05-15 00:00:00+00:00",
+          "distance_km": 30.034847336826523
+        },
+        {
+          "station": "BNDR",
+          "age_days": 950.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 27.974946879000015,
+          "latitude": 40.3486532315,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2024-01-30 00:00:00+00:00",
+          "distance_km": 53.96440112964143
+        },
+        {
+          "station": "BAND",
+          "age_days": 4623.787256027025,
+          "coverage_90d": 0.0,
+          "longitude": 27.996711930900005,
+          "latitude": 40.3312261382,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2014-01-09 00:00:00+00:00",
+          "distance_km": 55.35446292990635
+        },
+        {
+          "station": "TEKR",
+          "age_days": 1210.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 27.496501533699984,
+          "latitude": 40.9583366602,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2023-05-15 00:00:00+00:00",
+          "distance_km": 57.583106950958715
+        }
+      ],
+      "evidence": "catalog and station observations; not mechanical stress",
+      "completeness": {
+        "status": "insufficient",
+        "n": 48,
+        "mc": null,
+        "b": null
+      },
+      "small_event_indicators_available": false,
+      "count_interpretation": "Raw observed counts; detection changes may dominate when completeness is unavailable.",
+      "literature": {
+        "source_id": "TRCF045",
+        "slip_rate_mm_year_range": [
+          14.6,
+          26.3
+        ],
+        "interpretation": "parent-source literature range, not a measured current section slip rate",
+        "url": "https://seismofaults.eu/efsm20documentation"
+      },
+      "etas_residual": {
+        "magnitude_floor": 3.0,
+        "observed_weighted_count_30d": 9.881130262110747e-15,
+        "expected_count_30d": 0.0615234375,
+        "difference": -0.06152343749999012,
+        "predictive_count_interval": [
+          0.0,
+          1.0
+        ],
+        "reference": "2026-08-07 18:53:38.920735+00:00",
+        "interpretation": "departure from previously conditioned ETAS, not a stress estimate"
+      }
+    },
+    {
+      "id": "MMF-P15",
+      "windows": {
+        "30": {
+          "weighted_count": 0.7421554134735507,
+          "effective_n": 2.7819577885472837,
+          "mean_depth_km": 8.832929435574076,
+          "along_fault_x_km": -2.616482810061075
+        },
+        "90": {
+          "weighted_count": 3.092458089569927,
+          "effective_n": 10.76325237501078,
+          "mean_depth_km": 9.164976014357785,
+          "along_fault_x_km": -5.5493819824781765
+        },
+        "365": {
+          "weighted_count": 18.313848855519282,
+          "effective_n": 57.75980020950293,
+          "mean_depth_km": 9.262652028924386,
+          "along_fault_x_km": -1.1699793798088371
+        }
+      },
+      "gnss": [
+        {
+          "station": "SLVR",
+          "age_days": 1210.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 28.24847247859998,
+          "latitude": 41.0760829273,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2023-05-15 00:00:00+00:00",
+          "distance_km": 26.99760573465719
+        },
+        {
+          "station": "ISTN",
+          "age_days": 950.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 28.831639348599992,
+          "latitude": 40.9909643107,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2024-01-30 00:00:00+00:00",
+          "distance_km": 50.46590688754448
+        },
+        {
+          "station": "YLDZ",
+          "age_days": 2270.7872560270257,
+          "coverage_90d": 0.0,
+          "longitude": 28.888745458699987,
+          "latitude": 41.0232389498,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2020-06-19 00:00:00+00:00",
+          "distance_km": 56.23401793387443
+        },
+        {
+          "station": "BNDR",
+          "age_days": 950.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 27.974946879000015,
+          "latitude": 40.3486532315,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2024-01-30 00:00:00+00:00",
+          "distance_km": 59.315743227474606
+        }
+      ],
+      "evidence": "catalog and station observations; not mechanical stress",
+      "completeness": {
+        "status": "insufficient",
+        "n": 38,
+        "mc": null,
+        "b": null
+      },
+      "small_event_indicators_available": false,
+      "count_interpretation": "Raw observed counts; detection changes may dominate when completeness is unavailable.",
+      "literature": {
+        "source_id": "TRCF045",
+        "slip_rate_mm_year_range": [
+          14.6,
+          26.3
+        ],
+        "interpretation": "parent-source literature range, not a measured current section slip rate",
+        "url": "https://seismofaults.eu/efsm20documentation"
+      },
+      "etas_residual": {
+        "magnitude_floor": 3.0,
+        "observed_weighted_count_30d": 1.455192927257183e-09,
+        "expected_count_30d": 0.08935546875,
+        "difference": -0.08935546729480708,
+        "predictive_count_interval": [
+          0.0,
+          1.0
+        ],
+        "reference": "2026-08-07 18:53:38.920735+00:00",
+        "interpretation": "departure from previously conditioned ETAS, not a stress estimate"
+      }
+    },
+    {
+      "id": "MMF-P16",
+      "windows": {
+        "30": {
+          "weighted_count": 0.4090722343992043,
+          "effective_n": 1.014943796813656,
+          "mean_depth_km": 7.052599507182864,
+          "along_fault_x_km": -3.452046609527181
+        },
+        "90": {
+          "weighted_count": 0.8606230277215074,
+          "effective_n": 2.90195332307312,
+          "mean_depth_km": 8.976890683377873,
+          "along_fault_x_km": -6.737960531026576
+        },
+        "365": {
+          "weighted_count": 12.334617790056182,
+          "effective_n": 34.28495157124037,
+          "mean_depth_km": 9.56501236822846,
+          "along_fault_x_km": -3.4108073538584085
+        }
+      },
+      "gnss": [
+        {
+          "station": "SLVR",
+          "age_days": 1210.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 28.24847247859998,
+          "latitude": 41.0760829273,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2023-05-15 00:00:00+00:00",
+          "distance_km": 27.829930569772554
+        },
+        {
+          "station": "ISTN",
+          "age_days": 950.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 28.831639348599992,
+          "latitude": 40.9909643107,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2024-01-30 00:00:00+00:00",
+          "distance_km": 40.691723649280235
+        },
+        {
+          "station": "YLDZ",
+          "age_days": 2270.7872560270257,
+          "coverage_90d": 0.0,
+          "longitude": 28.888745458699987,
+          "latitude": 41.0232389498,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2020-06-19 00:00:00+00:00",
+          "distance_km": 46.52981312074965
+        },
+        {
+          "station": "SVRT",
+          "age_days": 3563.7872560270257,
+          "coverage_90d": 0.0,
+          "longitude": 28.97351389710002,
+          "latitude": 40.8747149222,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2016-12-04 00:00:00+00:00",
+          "distance_km": 49.56351203042212
+        }
+      ],
+      "evidence": "catalog and station observations; not mechanical stress",
+      "completeness": {
+        "status": "insufficient",
+        "n": 29,
+        "mc": null,
+        "b": null
+      },
+      "small_event_indicators_available": false,
+      "count_interpretation": "Raw observed counts; detection changes may dominate when completeness is unavailable.",
+      "literature": {
+        "source_id": "TRCF045",
+        "slip_rate_mm_year_range": [
+          14.6,
+          26.3
+        ],
+        "interpretation": "parent-source literature range, not a measured current section slip rate",
+        "url": "https://seismofaults.eu/efsm20documentation"
+      },
+      "etas_residual": {
+        "magnitude_floor": 3.0,
+        "observed_weighted_count_30d": 5.902796989032619e-06,
+        "expected_count_30d": 0.072265625,
+        "difference": -0.07225972220301097,
+        "predictive_count_interval": [
+          0.0,
+          1.0
+        ],
+        "reference": "2026-08-07 18:53:38.920735+00:00",
+        "interpretation": "departure from previously conditioned ETAS, not a stress estimate"
+      }
+    },
+    {
+      "id": "MMF-P17",
+      "windows": {
+        "30": {
+          "weighted_count": 0.14956190599883762,
+          "effective_n": 1.7838222608416896,
+          "mean_depth_km": 7.03672015642005,
+          "along_fault_x_km": -4.167610902058402
+        },
+        "90": {
+          "weighted_count": 0.4635446452734018,
+          "effective_n": 3.261055743398505,
+          "mean_depth_km": 9.590447643072153,
+          "along_fault_x_km": 5.089915694788844
+        },
+        "365": {
+          "weighted_count": 6.172245574554964,
+          "effective_n": 27.489930570860054,
+          "mean_depth_km": 9.718014599859313,
+          "along_fault_x_km": -2.546287765023815
+        }
+      },
+      "gnss": [
+        {
+          "station": "ISTN",
+          "age_days": 950.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 28.831639348599992,
+          "latitude": 40.9909643107,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2024-01-30 00:00:00+00:00",
+          "distance_km": 31.20741939056613
+        },
+        {
+          "station": "SLVR",
+          "age_days": 1210.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 28.24847247859998,
+          "latitude": 41.0760829273,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2023-05-15 00:00:00+00:00",
+          "distance_km": 32.304202938413496
+        },
+        {
+          "station": "YLDZ",
+          "age_days": 2270.7872560270257,
+          "coverage_90d": 0.0,
+          "longitude": 28.888745458699987,
+          "latitude": 41.0232389498,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2020-06-19 00:00:00+00:00",
+          "distance_km": 37.140185681163786
+        },
+        {
+          "station": "SVRT",
+          "age_days": 3563.7872560270257,
+          "coverage_90d": 0.0,
+          "longitude": 28.97351389710002,
+          "latitude": 40.8747149222,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2016-12-04 00:00:00+00:00",
+          "distance_km": 39.585949759145215
+        }
+      ],
+      "evidence": "catalog and station observations; not mechanical stress",
+      "completeness": {
+        "status": "insufficient",
+        "n": 9,
+        "mc": null,
+        "b": null
+      },
+      "small_event_indicators_available": false,
+      "count_interpretation": "Raw observed counts; detection changes may dominate when completeness is unavailable.",
+      "literature": {
+        "source_id": "TRCF045",
+        "slip_rate_mm_year_range": [
+          14.6,
+          26.3
+        ],
+        "interpretation": "parent-source literature range, not a measured current section slip rate",
+        "url": "https://seismofaults.eu/efsm20documentation"
+      },
+      "etas_residual": {
+        "magnitude_floor": 3.0,
+        "observed_weighted_count_30d": 0.0006050773605242222,
+        "expected_count_30d": 0.04443359375,
+        "difference": -0.043828516389475776,
+        "predictive_count_interval": [
+          0.0,
+          1.0
+        ],
+        "reference": "2026-08-07 18:53:38.920735+00:00",
+        "interpretation": "departure from previously conditioned ETAS, not a stress estimate"
+      }
+    },
+    {
+      "id": "MMF-P18",
+      "windows": {
+        "30": {
+          "weighted_count": 0.39748296158081836,
+          "effective_n": 1.0128940167583818,
+          "mean_depth_km": 7.011888023769108,
+          "along_fault_x_km": 5.252286701298343
+        },
+        "90": {
+          "weighted_count": 1.6196755552325033,
+          "effective_n": 5.2340550356465965,
+          "mean_depth_km": 8.102081036244703,
+          "along_fault_x_km": 5.16736096768337
+        },
+        "365": {
+          "weighted_count": 10.622696552643909,
+          "effective_n": 35.07737605760245,
+          "mean_depth_km": 9.45788854156064,
+          "along_fault_x_km": 4.937629901963298
+        }
+      },
+      "gnss": [
+        {
+          "station": "ISTN",
+          "age_days": 950.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 28.831639348599992,
+          "latitude": 40.9909643107,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2024-01-30 00:00:00+00:00",
+          "distance_km": 22.35843344509952
+        },
+        {
+          "station": "YLDZ",
+          "age_days": 2270.7872560270257,
+          "coverage_90d": 0.0,
+          "longitude": 28.888745458699987,
+          "latitude": 41.0232389498,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2020-06-19 00:00:00+00:00",
+          "distance_km": 28.350617296466144
+        },
+        {
+          "station": "SVRT",
+          "age_days": 3563.7872560270257,
+          "coverage_90d": 0.0,
+          "longitude": 28.97351389710002,
+          "latitude": 40.8747149222,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2016-12-04 00:00:00+00:00",
+          "distance_km": 29.597017473482058
+        },
+        {
+          "station": "YSST",
+          "age_days": 4093.7872560270257,
+          "coverage_90d": 0.0,
+          "longitude": 28.99086993650002,
+          "latitude": 40.8657787202,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2015-06-23 00:00:00+00:00",
+          "distance_km": 31.049623995955844
+        }
+      ],
+      "evidence": "catalog and station observations; not mechanical stress",
+      "completeness": {
+        "status": "insufficient",
+        "n": 25,
+        "mc": null,
+        "b": null
+      },
+      "small_event_indicators_available": false,
+      "count_interpretation": "Raw observed counts; detection changes may dominate when completeness is unavailable.",
+      "literature": {
+        "source_id": "TRCF045",
+        "slip_rate_mm_year_range": [
+          14.6,
+          26.3
+        ],
+        "interpretation": "parent-source literature range, not a measured current section slip rate",
+        "url": "https://seismofaults.eu/efsm20documentation"
+      },
+      "etas_residual": {
+        "magnitude_floor": 3.0,
+        "observed_weighted_count_30d": 0.00166506348800291,
+        "expected_count_30d": 0.02392578125,
+        "difference": -0.02226071776199709,
+        "predictive_count_interval": [
+          0.0,
+          0.0
+        ],
+        "reference": "2026-08-07 18:53:38.920735+00:00",
+        "interpretation": "departure from previously conditioned ETAS, not a stress estimate"
+      }
+    },
+    {
+      "id": "MMF-P19",
+      "windows": {
+        "30": {
+          "weighted_count": 0.43389283684868896,
+          "effective_n": 1.1925059395120738,
+          "mean_depth_km": 7.082652818691682,
+          "along_fault_x_km": -2.824696918897404
+        },
+        "90": {
+          "weighted_count": 2.616410176761637,
+          "effective_n": 7.915457032725969,
+          "mean_depth_km": 7.729915872942767,
+          "along_fault_x_km": 0.5652047098982671
+        },
+        "365": {
+          "weighted_count": 15.26891279845572,
+          "effective_n": 42.87648200665876,
+          "mean_depth_km": 9.02444504570484,
+          "along_fault_x_km": 0.13428646202653663
+        }
+      },
+      "gnss": [
+        {
+          "station": "ISTN",
+          "age_days": 950.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 28.831639348599992,
+          "latitude": 40.9909643107,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2024-01-30 00:00:00+00:00",
+          "distance_km": 15.451043429839387
+        },
+        {
+          "station": "SVRT",
+          "age_days": 3563.7872560270257,
+          "coverage_90d": 0.0,
+          "longitude": 28.97351389710002,
+          "latitude": 40.8747149222,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2016-12-04 00:00:00+00:00",
+          "distance_km": 19.60092120577812
+        },
+        {
+          "station": "YSST",
+          "age_days": 4093.7872560270257,
+          "coverage_90d": 0.0,
+          "longitude": 28.99086993650002,
+          "latitude": 40.8657787202,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2015-06-23 00:00:00+00:00",
+          "distance_km": 21.063308768737148
+        },
+        {
+          "station": "YLDZ",
+          "age_days": 2270.7872560270257,
+          "coverage_90d": 0.0,
+          "longitude": 28.888745458699987,
+          "latitude": 41.0232389498,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2020-06-19 00:00:00+00:00",
+          "distance_km": 21.078850364380912
+        }
+      ],
+      "evidence": "catalog and station observations; not mechanical stress",
+      "completeness": {
+        "status": "insufficient",
+        "n": 34,
+        "mc": null,
+        "b": null
+      },
+      "small_event_indicators_available": false,
+      "count_interpretation": "Raw observed counts; detection changes may dominate when completeness is unavailable.",
+      "literature": {
+        "source_id": "TRCF045",
+        "slip_rate_mm_year_range": [
+          14.6,
+          26.3
+        ],
+        "interpretation": "parent-source literature range, not a measured current section slip rate",
+        "url": "https://seismofaults.eu/efsm20documentation"
+      },
+      "etas_residual": {
+        "magnitude_floor": 3.0,
+        "observed_weighted_count_30d": 0.0014757639916541591,
+        "expected_count_30d": 0.009765625,
+        "difference": -0.00828986100834584,
+        "predictive_count_interval": [
+          0.0,
+          0.0
+        ],
+        "reference": "2026-08-07 18:53:38.920735+00:00",
+        "interpretation": "departure from previously conditioned ETAS, not a stress estimate"
+      }
+    },
+    {
+      "id": "MMF-P20",
+      "windows": {
+        "30": {
+          "weighted_count": 1.0688820099011551,
+          "effective_n": 6.860878146883288,
+          "mean_depth_km": 9.311376926632068,
+          "along_fault_x_km": 10.722270942369867
+        },
+        "90": {
+          "weighted_count": 2.524752147476829,
+          "effective_n": 9.438129496876561,
+          "mean_depth_km": 8.352998518451134,
+          "along_fault_x_km": 1.9535547056897515
+        },
+        "365": {
+          "weighted_count": 10.525486470602356,
+          "effective_n": 34.38781726584617,
+          "mean_depth_km": 8.978611442416272,
+          "along_fault_x_km": -3.7840597353432117
+        }
+      },
+      "gnss": [
+        {
+          "station": "SVRT",
+          "age_days": 3563.7872560270257,
+          "coverage_90d": 0.0,
+          "longitude": 28.97351389710002,
+          "latitude": 40.8747149222,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2016-12-04 00:00:00+00:00",
+          "distance_km": 9.838755926865085
+        },
+        {
+          "station": "YSST",
+          "age_days": 4093.7872560270257,
+          "coverage_90d": 0.0,
+          "longitude": 28.99086993650002,
+          "latitude": 40.8657787202,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2015-06-23 00:00:00+00:00",
+          "distance_km": 11.175238487975703
+        },
+        {
+          "station": "ISTN",
+          "age_days": 950.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 28.831639348599992,
+          "latitude": 40.9909643107,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2024-01-30 00:00:00+00:00",
+          "distance_km": 14.799738581578678
+        },
+        {
+          "station": "YLDZ",
+          "age_days": 2270.7872560270257,
+          "coverage_90d": 0.0,
+          "longitude": 28.888745458699987,
+          "latitude": 41.0232389498,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2020-06-19 00:00:00+00:00",
+          "distance_km": 18.384889801519876
+        }
+      ],
+      "evidence": "catalog and station observations; not mechanical stress",
+      "completeness": {
+        "status": "insufficient",
+        "n": 18,
+        "mc": null,
+        "b": null
+      },
+      "small_event_indicators_available": false,
+      "count_interpretation": "Raw observed counts; detection changes may dominate when completeness is unavailable.",
+      "literature": {
+        "source_id": "TRCF045",
+        "slip_rate_mm_year_range": [
+          14.6,
+          26.3
+        ],
+        "interpretation": "parent-source literature range, not a measured current section slip rate",
+        "url": "https://seismofaults.eu/efsm20documentation"
+      },
+      "etas_residual": {
+        "magnitude_floor": 3.0,
+        "observed_weighted_count_30d": 0.0018044504931914885,
+        "expected_count_30d": 0.0068359375,
+        "difference": -0.0050314870068085115,
+        "predictive_count_interval": [
+          0.0,
+          0.0
+        ],
+        "reference": "2026-08-07 18:53:38.920735+00:00",
+        "interpretation": "departure from previously conditioned ETAS, not a stress estimate"
+      }
+    },
+    {
+      "id": "MMF-P21",
+      "windows": {
+        "30": {
+          "weighted_count": 31.013811399230335,
+          "effective_n": 165.82646507315715,
+          "mean_depth_km": 8.342852081759384,
+          "along_fault_x_km": 10.99795996853877
+        },
+        "90": {
+          "weighted_count": 31.447944007418084,
+          "effective_n": 169.26267429611158,
+          "mean_depth_km": 8.338014393606205,
+          "along_fault_x_km": 10.752226800973126
+        },
+        "365": {
+          "weighted_count": 35.16303625951165,
+          "effective_n": 187.60937958785362,
+          "mean_depth_km": 8.322762192552135,
+          "along_fault_x_km": 9.613098375906937
+        }
+      },
+      "gnss": [
+        {
+          "station": "YSST",
+          "age_days": 4093.7872560270257,
+          "coverage_90d": 0.0,
+          "longitude": 28.99086993650002,
+          "latitude": 40.8657787202,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2015-06-23 00:00:00+00:00",
+          "distance_km": 4.534503874394657
+        },
+        {
+          "station": "SVRT",
+          "age_days": 3563.7872560270257,
+          "coverage_90d": 0.0,
+          "longitude": 28.97351389710002,
+          "latitude": 40.8747149222,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2016-12-04 00:00:00+00:00",
+          "distance_km": 5.170697986071594
+        },
+        {
+          "station": "ISTN",
+          "age_days": 950.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 28.831639348599992,
+          "latitude": 40.9909643107,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2024-01-30 00:00:00+00:00",
+          "distance_km": 21.488914506638498
+        },
+        {
+          "station": "YLDZ",
+          "age_days": 2270.7872560270257,
+          "coverage_90d": 0.0,
+          "longitude": 28.888745458699987,
+          "latitude": 41.0232389498,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2020-06-19 00:00:00+00:00",
+          "distance_km": 22.70155005913748
+        }
+      ],
+      "evidence": "catalog and station observations; not mechanical stress",
+      "completeness": {
+        "status": "insufficient",
+        "n": 21,
+        "mc": null,
+        "b": null
+      },
+      "small_event_indicators_available": false,
+      "count_interpretation": "Raw observed counts; detection changes may dominate when completeness is unavailable.",
+      "literature": {
+        "source_id": "TRCF045",
+        "slip_rate_mm_year_range": [
+          14.6,
+          26.3
+        ],
+        "interpretation": "parent-source literature range, not a measured current section slip rate",
+        "url": "https://seismofaults.eu/efsm20documentation"
+      },
+      "etas_residual": {
+        "magnitude_floor": 3.0,
+        "observed_weighted_count_30d": 0.16863449935258035,
+        "expected_count_30d": 0.01220703125,
+        "difference": 0.15642746810258035,
+        "predictive_count_interval": [
+          0.0,
+          0.0
+        ],
+        "reference": "2026-08-07 18:53:38.920735+00:00",
+        "interpretation": "departure from previously conditioned ETAS, not a stress estimate"
+      }
+    },
+    {
+      "id": "MMF-P22",
+      "windows": {
+        "30": {
+          "weighted_count": 76.80925282663172,
+          "effective_n": 191.75534707482117,
+          "mean_depth_km": 8.079130773606476,
+          "along_fault_x_km": 1.9148504779614355
+        },
+        "90": {
+          "weighted_count": 78.11062131325542,
+          "effective_n": 195.80531114678166,
+          "mean_depth_km": 8.093558620719234,
+          "along_fault_x_km": 2.014237652250777
+        },
+        "365": {
+          "weighted_count": 86.46567222972368,
+          "effective_n": 221.92291471511447,
+          "mean_depth_km": 8.112206773917087,
+          "along_fault_x_km": 2.4190546129315234
+        }
+      },
+      "gnss": [
+        {
+          "station": "YSST",
+          "age_days": 4093.7872560270257,
+          "coverage_90d": 0.0,
+          "longitude": 28.99086993650002,
+          "latitude": 40.8657787202,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2015-06-23 00:00:00+00:00",
+          "distance_km": 11.35473723630393
+        },
+        {
+          "station": "SVRT",
+          "age_days": 3563.7872560270257,
+          "coverage_90d": 0.0,
+          "longitude": 28.97351389710002,
+          "latitude": 40.8747149222,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2016-12-04 00:00:00+00:00",
+          "distance_km": 13.049133859888606
+        },
+        {
+          "station": "YLOV",
+          "age_days": 1302.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 29.262350510500028,
+          "latitude": 40.649076125,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2023-02-12 00:00:00+00:00",
+          "distance_km": 21.964884563148903
+        },
+        {
+          "station": "QIBP",
+          "age_days": 22.787256027025464,
+          "coverage_90d": 0.7555555555555555,
+          "longitude": 29.170508105599993,
+          "latitude": 40.9962951455,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2026-08-15 00:00:00+00:00",
+          "distance_km": 24.81613346764325
+        }
+      ],
+      "evidence": "catalog and station observations; not mechanical stress",
+      "completeness": {
+        "status": "estimated",
+        "n": 153,
+        "mc": 1.3,
+        "b": 0.9578780442007103,
+        "b_interval": [
+          0.8060959380969613,
+          1.1096601503044594
+        ],
+        "ks_p": 0.36,
+        "method": "Mizrahi discrete GR KS; 200 simulations; uncertainty is sampling only"
+      },
+      "small_event_indicators_available": true,
+      "count_interpretation": "Raw observed counts; detection changes may dominate when completeness is unavailable.",
+      "literature": {
+        "source_id": "TRCF045",
+        "slip_rate_mm_year_range": [
+          14.6,
+          26.3
+        ],
+        "interpretation": "parent-source literature range, not a measured current section slip rate",
+        "url": "https://seismofaults.eu/efsm20documentation"
+      },
+      "etas_residual": {
+        "magnitude_floor": 3.0,
+        "observed_weighted_count_30d": 0.4086597568609166,
+        "expected_count_30d": 0.00927734375,
+        "difference": 0.3993824131109166,
+        "predictive_count_interval": [
+          0.0,
+          0.0
+        ],
+        "reference": "2026-08-07 18:53:38.920735+00:00",
+        "interpretation": "departure from previously conditioned ETAS, not a stress estimate"
+      }
+    },
+    {
+      "id": "MMF-P23",
+      "windows": {
+        "30": {
+          "weighted_count": 63.19647959706303,
+          "effective_n": 189.0399040818334,
+          "mean_depth_km": 7.921239586555334,
+          "along_fault_x_km": -7.342881247626227
+        },
+        "90": {
+          "weighted_count": 65.19041507743329,
+          "effective_n": 194.27394387431653,
+          "mean_depth_km": 7.956292584786992,
+          "along_fault_x_km": -7.146230719132847
+        },
+        "365": {
+          "weighted_count": 82.90904769139789,
+          "effective_n": 245.5903977847302,
+          "mean_depth_km": 8.052966211166675,
+          "along_fault_x_km": -5.260270999050756
+        }
+      },
+      "gnss": [
+        {
+          "station": "YLOV",
+          "age_days": 1302.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 29.262350510500028,
+          "latitude": 40.649076125,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2023-02-12 00:00:00+00:00",
+          "distance_km": 12.712956216832378
+        },
+        {
+          "station": "YSST",
+          "age_days": 4093.7872560270257,
+          "coverage_90d": 0.0,
+          "longitude": 28.99086993650002,
+          "latitude": 40.8657787202,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2015-06-23 00:00:00+00:00",
+          "distance_km": 20.82835358627137
+        },
+        {
+          "station": "SVRT",
+          "age_days": 3563.7872560270257,
+          "coverage_90d": 0.0,
+          "longitude": 28.97351389710002,
+          "latitude": 40.8747149222,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2016-12-04 00:00:00+00:00",
+          "distance_km": 22.58688343438776
+        },
+        {
+          "station": "UME4",
+          "age_days": 2038.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 29.44695625920002,
+          "latitude": 40.784304854,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2021-02-06 00:00:00+00:00",
+          "distance_km": 23.053231844414043
+        }
+      ],
+      "evidence": "catalog and station observations; not mechanical stress",
+      "completeness": {
+        "status": "estimated",
+        "n": 164,
+        "mc": 1.3,
+        "b": 0.9458412209495675,
+        "b_interval": [
+          0.8010799509570614,
+          1.0906024909420735
+        ],
+        "ks_p": 0.43,
+        "method": "Mizrahi discrete GR KS; 200 simulations; uncertainty is sampling only"
+      },
+      "small_event_indicators_available": true,
+      "count_interpretation": "Raw observed counts; detection changes may dominate when completeness is unavailable.",
+      "literature": {
+        "source_id": "TRCF045",
+        "slip_rate_mm_year_range": [
+          14.6,
+          26.3
+        ],
+        "interpretation": "parent-source literature range, not a measured current section slip rate",
+        "url": "https://seismofaults.eu/efsm20documentation"
+      },
+      "etas_residual": {
+        "magnitude_floor": 3.0,
+        "observed_weighted_count_30d": 0.3266094367153513,
+        "expected_count_30d": 0.01171875,
+        "difference": 0.3148906867153513,
+        "predictive_count_interval": [
+          0.0,
+          0.0
+        ],
+        "reference": "2026-08-07 18:53:38.920735+00:00",
+        "interpretation": "departure from previously conditioned ETAS, not a stress estimate"
+      }
+    },
+    {
+      "id": "MMF-P24",
+      "windows": {
+        "30": {
+          "weighted_count": 5.648206497927051,
+          "effective_n": 37.85473017812903,
+          "mean_depth_km": 7.588644522769466,
+          "along_fault_x_km": -11.186527050896666
+        },
+        "90": {
+          "weighted_count": 6.776870811020903,
+          "effective_n": 40.75955842430693,
+          "mean_depth_km": 7.795368775619074,
+          "along_fault_x_km": -10.34268253360224
+        },
+        "365": {
+          "weighted_count": 21.018138182202335,
+          "effective_n": 77.35670413388536,
+          "mean_depth_km": 8.224064935025643,
+          "along_fault_x_km": -6.321154092674868
+        }
+      },
+      "gnss": [
+        {
+          "station": "YLOV",
+          "age_days": 1302.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 29.262350510500028,
+          "latitude": 40.649076125,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2023-02-12 00:00:00+00:00",
+          "distance_km": 9.175490881064736
+        },
+        {
+          "station": "UME4",
+          "age_days": 2038.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 29.44695625920002,
+          "latitude": 40.784304854,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2021-02-06 00:00:00+00:00",
+          "distance_km": 14.272380543298572
+        },
+        {
+          "station": "TUBI",
+          "age_days": 1172.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 29.450687757600008,
+          "latitude": 40.7867269587,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2023-06-22 00:00:00+00:00",
+          "distance_km": 14.673822380691403
+        },
+        {
+          "station": "YSST",
+          "age_days": 4093.7872560270257,
+          "coverage_90d": 0.0,
+          "longitude": 28.99086993650002,
+          "latitude": 40.8657787202,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2015-06-23 00:00:00+00:00",
+          "distance_km": 29.900887824172894
+        }
+      ],
+      "evidence": "catalog and station observations; not mechanical stress",
+      "completeness": {
+        "status": "insufficient",
+        "n": 38,
+        "mc": null,
+        "b": null
+      },
+      "small_event_indicators_available": false,
+      "count_interpretation": "Raw observed counts; detection changes may dominate when completeness is unavailable.",
+      "literature": {
+        "source_id": "TRCF045",
+        "slip_rate_mm_year_range": [
+          14.6,
+          26.3
+        ],
+        "interpretation": "parent-source literature range, not a measured current section slip rate",
+        "url": "https://seismofaults.eu/efsm20documentation"
+      },
+      "etas_residual": {
+        "magnitude_floor": 3.0,
+        "observed_weighted_count_30d": 0.011371663626319676,
+        "expected_count_30d": 0.01123046875,
+        "difference": 0.00014119487631967555,
+        "predictive_count_interval": [
+          0.0,
+          0.0
+        ],
+        "reference": "2026-08-07 18:53:38.920735+00:00",
+        "interpretation": "departure from previously conditioned ETAS, not a stress estimate"
+      }
+    },
+    {
+      "id": "MMF-P25",
+      "windows": {
+        "30": {
+          "weighted_count": 0.7421612900905115,
+          "effective_n": 3.743174090293105,
+          "mean_depth_km": 7.191789958358756,
+          "along_fault_x_km": -10.76626458620736
+        },
+        "90": {
+          "weighted_count": 1.2246524531857825,
+          "effective_n": 4.781601225775986,
+          "mean_depth_km": 7.164520419758196,
+          "along_fault_x_km": -6.707360777091272
+        },
+        "365": {
+          "weighted_count": 5.456912263130557,
+          "effective_n": 25.890859428430254,
+          "mean_depth_km": 8.0007240894004,
+          "along_fault_x_km": -8.701203643963806
+        }
+      },
+      "gnss": [
+        {
+          "station": "UME4",
+          "age_days": 2038.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 29.44695625920002,
+          "latitude": 40.784304854,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2021-02-06 00:00:00+00:00",
+          "distance_km": 6.988050258998485
+        },
+        {
+          "station": "TUBI",
+          "age_days": 1172.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 29.450687757600008,
+          "latitude": 40.7867269587,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2023-06-22 00:00:00+00:00",
+          "distance_km": 7.363845550068136
+        },
+        {
+          "station": "YLOV",
+          "age_days": 1302.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 29.262350510500028,
+          "latitude": 40.649076125,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2023-02-12 00:00:00+00:00",
+          "distance_km": 15.41384903738437
+        },
+        {
+          "station": "QIBP",
+          "age_days": 22.787256027025464,
+          "coverage_90d": 0.7555555555555555,
+          "longitude": 29.170508105599993,
+          "latitude": 40.9962951455,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2026-08-15 00:00:00+00:00",
+          "distance_km": 36.268451914173305
+        }
+      ],
+      "evidence": "catalog and station observations; not mechanical stress",
+      "completeness": {
+        "status": "insufficient",
+        "n": 5,
+        "mc": null,
+        "b": null
+      },
+      "small_event_indicators_available": false,
+      "count_interpretation": "Raw observed counts; detection changes may dominate when completeness is unavailable.",
+      "literature": {
+        "source_id": "TRCF045",
+        "slip_rate_mm_year_range": [
+          14.6,
+          26.3
+        ],
+        "interpretation": "parent-source literature range, not a measured current section slip rate",
+        "url": "https://seismofaults.eu/efsm20documentation"
+      },
+      "etas_residual": {
+        "magnitude_floor": 3.0,
+        "observed_weighted_count_30d": 8.362864186906821e-06,
+        "expected_count_30d": 0.01171875,
+        "difference": -0.011710387135813093,
+        "predictive_count_interval": [
+          0.0,
+          0.0
+        ],
+        "reference": "2026-08-07 18:53:38.920735+00:00",
+        "interpretation": "departure from previously conditioned ETAS, not a stress estimate"
+      }
+    },
+    {
+      "id": "MMF-P26",
+      "windows": {
+        "30": {
+          "weighted_count": 0.012880894179994665,
+          "effective_n": 3.0613482648416204,
+          "mean_depth_km": 8.127618158826744,
+          "along_fault_x_km": -19.73238429757032
+        },
+        "90": {
+          "weighted_count": 0.3597090413570597,
+          "effective_n": 1.0773285474296477,
+          "mean_depth_km": 7.126930793155349,
+          "along_fault_x_km": -8.153274409049462
+        },
+        "365": {
+          "weighted_count": 0.6933043572411788,
+          "effective_n": 3.1618637260182756,
+          "mean_depth_km": 8.453594261600761,
+          "along_fault_x_km": -10.897874245681173
+        }
+      },
+      "gnss": [
+        {
+          "station": "TUBI",
+          "age_days": 1172.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 29.450687757600008,
+          "latitude": 40.7867269587,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2023-06-22 00:00:00+00:00",
+          "distance_km": 9.3592591808344
+        },
+        {
+          "station": "UME4",
+          "age_days": 2038.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 29.44695625920002,
+          "latitude": 40.784304854,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2021-02-06 00:00:00+00:00",
+          "distance_km": 9.415366207076532
+        },
+        {
+          "station": "YLOV",
+          "age_days": 1302.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 29.262350510500028,
+          "latitude": 40.649076125,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2023-02-12 00:00:00+00:00",
+          "distance_km": 24.452401702284366
+        },
+        {
+          "station": "IZMT",
+          "age_days": 1210.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 29.95093788989999,
+          "latitude": 40.8019804174,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2023-05-15 00:00:00+00:00",
+          "distance_km": 36.31332641742163
+        }
+      ],
+      "evidence": "catalog and station observations; not mechanical stress",
+      "completeness": {
+        "status": "insufficient",
+        "n": 1,
+        "mc": null,
+        "b": null
+      },
+      "small_event_indicators_available": false,
+      "count_interpretation": "Raw observed counts; detection changes may dominate when completeness is unavailable.",
+      "literature": {
+        "source_id": "TRCF045",
+        "slip_rate_mm_year_range": [
+          14.6,
+          26.3
+        ],
+        "interpretation": "parent-source literature range, not a measured current section slip rate",
+        "url": "https://seismofaults.eu/efsm20documentation"
+      },
+      "etas_residual": {
+        "magnitude_floor": 3.0,
+        "observed_weighted_count_30d": 1.3542380092896168e-10,
+        "expected_count_30d": 0.00732421875,
+        "difference": -0.007324218614576199,
+        "predictive_count_interval": [
+          0.0,
+          0.0
+        ],
+        "reference": "2026-08-07 18:53:38.920735+00:00",
+        "interpretation": "departure from previously conditioned ETAS, not a stress estimate"
+      }
+    },
+    {
+      "id": "MMF-P27",
+      "windows": {
+        "30": {
+          "weighted_count": 5.565758132050064e-06,
+          "effective_n": 3.2744134343942517,
+          "mean_depth_km": null,
+          "along_fault_x_km": null
+        },
+        "90": {
+          "weighted_count": 0.015885813766500053,
+          "effective_n": 1.0007052606629212,
+          "mean_depth_km": 7.0914531394384674,
+          "along_fault_x_km": -12.892727954610786
+        },
+        "365": {
+          "weighted_count": 0.017809036221385282,
+          "effective_n": 1.2472172870149503,
+          "mean_depth_km": 7.517472954327168,
+          "along_fault_x_km": -13.424307152638027
+        }
+      },
+      "gnss": [
+        {
+          "station": "TUBI",
+          "age_days": 1172.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 29.450687757600008,
+          "latitude": 40.7867269587,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2023-06-22 00:00:00+00:00",
+          "distance_km": 13.760362880652217
+        },
+        {
+          "station": "UME4",
+          "age_days": 2038.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 29.44695625920002,
+          "latitude": 40.784304854,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2021-02-06 00:00:00+00:00",
+          "distance_km": 13.9223923323253
+        },
+        {
+          "station": "YLOV",
+          "age_days": 1302.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 29.262350510500028,
+          "latitude": 40.649076125,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2023-02-12 00:00:00+00:00",
+          "distance_km": 29.554957680602353
+        },
+        {
+          "station": "IZMT",
+          "age_days": 1210.7872560270255,
+          "coverage_90d": 0.0,
+          "longitude": 29.95093788989999,
+          "latitude": 40.8019804174,
+          "available": false,
+          "status": "güncel ölçüm yetersiz",
+          "mode": "prospective",
+          "last_observation": "2023-05-15 00:00:00+00:00",
+          "distance_km": 31.072951327416273
+        }
+      ],
+      "evidence": "catalog and station observations; not mechanical stress",
+      "completeness": {
+        "status": "insufficient",
+        "n": 0,
+        "mc": null,
+        "b": null
+      },
+      "small_event_indicators_available": false,
+      "count_interpretation": "Raw observed counts; detection changes may dominate when completeness is unavailable.",
+      "literature": {
+        "source_id": "TRCF045",
+        "slip_rate_mm_year_range": [
+          14.6,
+          26.3
+        ],
+        "interpretation": "parent-source literature range, not a measured current section slip rate",
+        "url": "https://seismofaults.eu/efsm20documentation"
+      },
+      "etas_residual": {
+        "magnitude_floor": 3.0,
+        "observed_weighted_count_30d": 4.0222510873203505e-17,
+        "expected_count_30d": 0.0048828125,
+        "difference": -0.00488281249999996,
+        "predictive_count_interval": [
+          0.0,
+          0.0
+        ],
+        "reference": "2026-08-07 18:53:38.920735+00:00",
+        "interpretation": "departure from previously conditioned ETAS, not a stress estimate"
+      }
+    }
+  ],
+  "fit_info": {
+    "upstream_commit": "097f08b69a4f06f9c38d14799dedfbd4543144e3",
+    "iterations": 28,
+    "converged": true,
+    "trace": [
+      {
+        "iteration": 1,
+        "difference": 2.3938843620848163,
+        "branching_ratio": 0.2111683696748091
+      },
+      {
+        "iteration": 2,
+        "difference": 1.2528280847811244,
+        "branching_ratio": 0.3269056845682111
+      },
+      {
+        "iteration": 3,
+        "difference": 0.6373481098835408,
+        "branching_ratio": 0.38355421286829794
+      },
+      {
+        "iteration": 4,
+        "difference": 0.43084873238135224,
+        "branching_ratio": 0.41847372112637665
+      },
+      {
+        "iteration": 5,
+        "difference": 0.3048097602408305,
+        "branching_ratio": 0.44229984482194884
+      },
+      {
+        "iteration": 6,
+        "difference": 0.222332803866731,
+        "branching_ratio": 0.45937153283480786
+      },
+      {
+        "iteration": 7,
+        "difference": 0.16543388390163305,
+        "branching_ratio": 0.47195427236368603
+      },
+      {
+        "iteration": 8,
+        "difference": 0.12478146648331379,
+        "branching_ratio": 0.48139770055530917
+      },
+      {
+        "iteration": 9,
+        "difference": 0.09503756584601569,
+        "branching_ratio": 0.4885723567429623
+      },
+      {
+        "iteration": 10,
+        "difference": 0.07290643490458654,
+        "branching_ratio": 0.4940703564156759
+      },
+      {
+        "iteration": 11,
+        "difference": 0.0562323562064565,
+        "branching_ratio": 0.49830974874475525
+      },
+      {
+        "iteration": 12,
+        "difference": 0.04355303198255411,
+        "branching_ratio": 0.5015935395885106
+      },
+      {
+        "iteration": 13,
+        "difference": 0.03383982202664171,
+        "branching_ratio": 0.5041457967247106
+      },
+      {
+        "iteration": 14,
+        "difference": 0.026360370987880632,
+        "branching_ratio": 0.5061345810018151
+      },
+      {
+        "iteration": 15,
+        "difference": 0.020572959270264923,
+        "branching_ratio": 0.5076873705546994
+      },
+      {
+        "iteration": 16,
+        "difference": 0.016080774738852277,
+        "branching_ratio": 0.5089015143498166
+      },
+      {
+        "iteration": 17,
+        "difference": 0.01258448481270924,
+        "branching_ratio": 0.509851946663212
+      },
+      {
+        "iteration": 18,
+        "difference": 0.009857253248983122,
+        "branching_ratio": 0.5105966362735668
+      },
+      {
+        "iteration": 19,
+        "difference": 0.007727382895322155,
+        "branching_ratio": 0.5111805225671804
+      },
+      {
+        "iteration": 20,
+        "difference": 0.006060620780841575,
+        "branching_ratio": 0.5116385709723436
+      },
+      {
+        "iteration": 21,
+        "difference": 0.004756219327858302,
+        "branching_ratio": 0.5119980532618165
+      },
+      {
+        "iteration": 22,
+        "difference": 0.003733280196577149,
+        "branching_ratio": 0.512280279325077
+      },
+      {
+        "iteration": 23,
+        "difference": 0.0029313042295843195,
+        "branching_ratio": 0.5125018886004742
+      },
+      {
+        "iteration": 24,
+        "difference": 0.0023018084430117547,
+        "branching_ratio": 0.5126759318683112
+      },
+      {
+        "iteration": 25,
+        "difference": 0.001808506026144574,
+        "branching_ratio": 0.5128126607450408
+      },
+      {
+        "iteration": 26,
+        "difference": 0.0014205922610586175,
+        "branching_ratio": 0.5129201269725484
+      },
+      {
+        "iteration": 27,
+        "difference": 0.0011166223805411102,
+        "branching_ratio": 0.5130045290309891
+      },
+      {
+        "iteration": 28,
+        "difference": 0.0008767242847896872,
+        "branching_ratio": 0.5130708564834144
+      }
+    ],
+    "events": 1540,
+    "fit_end": "2025-01-01 00:00:00+00:00",
+    "mc": 3.0,
+    "branching_ratio": 0.5130708564834144,
+    "fixed_parameters": {
+      "omega": 0.25,
+      "log10_tau": 3.0,
+      "gamma": 1.0,
+      "rho": 1.0
+    },
+    "magnitude_caveat": "preferred reported types mixed; Mw-equivalent sensitivity required",
+    "spatial_boundary": "upstream infinite-plane offspring integral; finite context checked by sensitivity"
+  },
+  "gnss_pairs": []
+}

@@ -1,0 +1,50 @@
+# Formatter and linter settings. The project runs from the repository root
+# (see README.md) and is not packaged.
+#
+# The excluded source files are hash-locked. The fault-aware ETAS run checks them
+# before it issues a prospective forecast, and
+# reports/tidal_holdout/PREREGISTRATION.md freezes the tidal and catalog code.
+# Reformatting them would break those checks even without a behaviour change.
+
+[tool.black]
+line-length = 100
+target-version = ["py312"]
+force-exclude = '''
+(
+    src/fault_forecasting/(common|data|etas|models|geometry|state|predict|integrity)\.py
+  | src/tidal/(holdout|engine|stress|ephemeris|phase|stats|catalog)\.py
+  | src/cleaning/blasts\.py
+  | vendor/
+)
+'''
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+force-exclude = true
+extend-exclude = [
+    "vendor",
+    "src/fault_forecasting/common.py",
+    "src/fault_forecasting/data.py",
+    "src/fault_forecasting/etas.py",
+    "src/fault_forecasting/models.py",
+    "src/fault_forecasting/geometry.py",
+    "src/fault_forecasting/state.py",
+    "src/fault_forecasting/predict.py",
+    "src/fault_forecasting/integrity.py",
+    "src/tidal/holdout.py",
+    "src/tidal/engine.py",
+    "src/tidal/stress.py",
+    "src/tidal/ephemeris.py",
+    "src/tidal/phase.py",
+    "src/tidal/stats.py",
+    "src/tidal/catalog.py",
+    "src/cleaning/blasts.py",
+]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+[tool.ruff.lint.per-file-ignores]
+"reports/audit_2026-09-06/run_audit.py" = ["E402"]  # imports follow sys.path setup
+"tests/*" = ["E731"]

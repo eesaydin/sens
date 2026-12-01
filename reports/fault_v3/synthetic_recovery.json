@@ -1,0 +1,58 @@
+{
+  "simulation_events": 1667,
+  "seconds": 2.6286332607269287,
+  "true_branching_ratio": 0.3,
+  "estimated_branching_ratio": 0.2839420888956836,
+  "true_background_log10_mu": -5,
+  "estimated_background_log10_mu": -5.084309916220362,
+  "fit": {
+    "upstream_commit": "097f08b69a4f06f9c38d14799dedfbd4543144e3",
+    "iterations": 6,
+    "converged": true,
+    "trace": [
+      {
+        "iteration": 1,
+        "difference": 0.8835108963241419,
+        "branching_ratio": 0.24174340273140152
+      },
+      {
+        "iteration": 2,
+        "difference": 0.32042660988942384,
+        "branching_ratio": 0.27559177675752006
+      },
+      {
+        "iteration": 3,
+        "difference": 0.07496130237534009,
+        "branching_ratio": 0.28212973403056546
+      },
+      {
+        "iteration": 4,
+        "difference": 0.017289151129954057,
+        "branching_ratio": 0.2835476913171708
+      },
+      {
+        "iteration": 5,
+        "difference": 0.003989768721250144,
+        "branching_ratio": 0.2838683737166869
+      },
+      {
+        "iteration": 6,
+        "difference": 0.0009267012626553595,
+        "branching_ratio": 0.2839420888956836
+      }
+    ],
+    "events": 1298,
+    "fit_end": "2008-05-19 00:00:00+00:00",
+    "mc": 3.1,
+    "branching_ratio": 0.2839420888956836,
+    "fixed_parameters": {
+      "omega": 0.25,
+      "log10_tau": 3.0,
+      "gamma": 1.0,
+      "rho": 1.0
+    },
+    "magnitude_caveat": "preferred reported types mixed; Mw-equivalent sensitivity required",
+    "spatial_boundary": "upstream infinite-plane offspring integral; finite context checked by sensitivity"
+  },
+  "passed": true
+}

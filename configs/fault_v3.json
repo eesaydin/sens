@@ -1,0 +1,21 @@
+{
+  "schema": "fault-v3.0", "seed": 42,
+  "region": [26.5,40.3,29.6,41.1], "context": [26.0,39.8,30.2,41.6],
+  "section_km": 10, "location_sigma_km": 5,
+  "horizons_days": [7,30], "target_magnitude": 4.0,
+  "magnitude_definition": "AFAD preferred reported magnitude, type retained; not necessarily Mw",
+  "reference_stride_days": 7, "simulation_count": 256,
+  "primary_metric": "regional Brier, reported M>=4, 7 days",
+  "development": [2015,2016,2017], "evaluation_years": [2018,2019,2020,2021,2022,2023,2024,2025,2026],
+  "bootstrap_block_days": [90,30,180], "bootstrap_repeats": 1000,
+  "gnss_min_90day_coverage": 0.8, "gnss_max_age_days": 30,
+  "mode": "retrospective_reconstruction", "promote": false,
+  "limits": {"em_iterations": 40, "simulation_event_cap": 2000000},
+  "sources": {
+    "efsm": "https://seismofaults.eu/efsm20data",
+    "ipgp": "https://www.ipgp.fr/~delorme/marmara.php",
+    "gfz": "https://doi.org/10.5880/GFZ.4.2.2023.002",
+    "gnss": "https://geodesy.unr.edu/PlugNPlayPortal.php",
+    "etas_commit": "097f08b69a4f06f9c38d14799dedfbd4543144e3"
+  }
+}

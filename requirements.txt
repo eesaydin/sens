@@ -1,0 +1,16 @@
+# Core research pipelines: src/forecasting, src/fault_forecasting, src/tidal, src/cleaning.
+# Versions match the environment used for the published runs (Python 3.12).
+numpy==2.5.2
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.0
+joblib==1.6.0
+threadpoolctl==3.6.0
+requests==2.34.2
+shapely==2.1.2
+pyproj==3.8.0
+pyshp==3.1.6
+geopandas==1.1.4
+pyogrio==0.13.0
+pynverse==0.1.4.6
+tabulate==0.10.0

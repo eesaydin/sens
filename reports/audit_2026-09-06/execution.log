@@ -1,0 +1,31 @@
+{'name': 'python_syntax', 'status': 'PASS', 'detail': {'files': 26}}
+{'name': 'catalog_integrity', 'status': 'PASS', 'detail': {'rows': 77274, 'start': '2004-01-01 02:40:32', 'end': '2025-12-31 23:40:34'}}
+{'name': 'daily_features_preserve_catalog_start', 'status': 'FAIL', 'detail': {'actual_start': '2010-08-11 00:00:00', 'expected_start': '2004-01-01 00:00:00', 'omitted_events': 6801}}
+{'name': 'daily_features_preserve_edge_events', 'status': 'FAIL', 'detail': {'dates': ['2025-01-02 00:00:00'], 'max_magnitude': 1.0}}
+{'name': 'daily_features_without_micro_events', 'status': 'PASS', 'detail': {'days_returned': 2, 'expected_days': 2}}
+{'name': 'saved_arrays_finite_and_binary_targets', 'status': 'PASS', 'detail': {}}
+{'name': 'lstm_split_has_no_overlapping_windows', 'status': 'FAIL', 'detail': {'test_samples': 1118, 'within_29_days_of_training_fraction': 1.0, 'adjacent_training_fraction': 0.9552772808586762, 'saved_adjacent_windows_share_29_days': True}}
+{'name': 'training_and_inference_geography_agree', 'status': 'FAIL', 'detail': {'training_lat_edges': [39.0, 42.200000000000045], 'inference_lat_edges': [40.0, 41.60000000000002], 'training_lon_edges': [26.0, 32.199999999999974], 'inference_lon_edges': [26.0, 29.100000000000044], 'both_shapes': [16, 31]}}
+{'name': 'saved_grid_matches_broad_training_geography', 'status': 'PASS', 'detail': {'first_window_days': 30}}
+{'name': 'grid_edges_stay_inside_configured_bounds', 'status': 'FAIL', 'detail': {'actual_shape': [16, 31], 'intended_shape': [15, 30]}}
+{'name': 'grid_label_includes_first_forecast_day', 'status': 'FAIL', 'detail': {'input_last_day': '2025-01-30 00:00:00', 'quake_day': '2025-01-31 00:00:00', 'actual_target_max': 0.0}}
+{'name': 'lstm_label_includes_first_forecast_day', 'status': 'PASS', 'detail': {'first_label': 1.0}}
+{'name': 'out_of_focus_event_excluded_from_all_channels', 'status': 'FAIL', 'detail': {'normalized_count_sum': 0.0, 'normalized_mag_max': 0.7377049326896667, 'event_latitude': 39.95}}
+{'name': 'forward_validation_excludes_reference_day_from_lstm_input', 'status': 'FAIL', 'detail': {'reference_day_magnitude': 4.5, 'lstm_input_max_mag': 4.5, 'spatial_input_max_mag': 1.0}}
+{'name': 'api_outage_distinguishable_from_zero_events', 'status': 'FAIL', 'detail': {'http_403': ([], 0), 'empty_day': ([], 0)}}
+{'name': 'map_with_canonical_schema', 'status': 'PASS', 'detail': {}}
+{'name': 'saved_lstm_load_and_inference', 'status': 'PASS', 'detail': {'predictions': 1118}}
+{'name': 'fallback_model_loads_with_production_loader', 'status': 'FAIL', 'detail': {'error': "Could not locate function 'loss'. Make sure custom classes and functions are decorated with `@keras.saving.register_keras_serializable()`. If they are already decorated, make sure they are all imported so that the decorator is run before trying to load them. Full object config: {'module': 'builtins', 'class_name': 'function', 'config': 'loss', 'registered_name': 'function'}"}}
+V5 validation progress 0 / 1600
+V5 validation progress 160 / 1600
+V5 validation progress 320 / 1600
+V5 validation progress 480 / 1600
+V5 validation progress 640 / 1600
+V5 validation progress 800 / 1600
+V5 validation progress 960 / 1600
+V5 validation progress 1120 / 1600
+V5 validation progress 1280 / 1600
+V5 validation progress 1440 / 1600
+{'name': 'saved_v5_load_and_inference', 'status': 'PASS', 'detail': {'shape': [1600, 16, 31, 1]}}
+FINAL {"arrays": {"X_lstm.npy": {"shape": [5586, 30, 7], "dtype": "float64"}, "y_lstm.npy": {"shape": [5586], "dtype": "int64"}, "X_grid.npy": {"shape": [7999, 30, 16, 31, 3], "dtype": "float32"}, "y_grid.npy": {"shape": [7999, 16, 31, 1], "dtype": "float32"}}, "lstm_contaminated_random_split": {"samples": 1118, "positive_rate": 0.22361359570661896, "threshold": 0.6, "accuracy": 0.7933810375670841, "precision": 0.7111111111111111, "recall": 0.128, "f1": 0.21694915254237288, "average_precision": 0.4478054383086095, "brier": 0.28144046664237976, "confusion_tn_fp_fn_tp": [855, 13, 218, 32]}, "lstm_always_negative_accuracy": 0.776386404293381, "v5_existing_validation": {"samples": 793600, "positive_rate": 0.001685987925156951, "threshold": 0.4, "accuracy": 0.9982686491935484, "precision": 0.47680412371134023, "recall": 0.2765321375186846, "f1": 0.3500473036896878, "average_precision": 0.26280519238998595, "brier": 0.009142384864389896, "confusion_tn_fp_fn_tp": [791856, 406, 968, 370]}, "v5_recent_7day_same_cell_persistence": {"samples": 793600, "positive_rate": 0.001685987925156951, "threshold": 0.5, "accuracy": 0.9976045866935483, "precision": 0.2875471698113208, "recall": 0.28475336322869954, "f1": 0.28614344723995494, "average_precision": 0.08308592086808693, "brier": 0.002395413306451613, "confusion_tn_fp_fn_tp": [791318, 944, 957, 381]}, "v5_always_negative_accuracy": 0.9983140230178833, "v5_training_prevalence_brier": 0.0016834908165037632, "v5_warning": "Validation was used for checkpoint and threshold selection; global normalization also sees it. These are reproduction metrics, not independent future performance. Persistence baseline uses the same stored targets, whose offset is incorrect in current preprocessing."}
+CHECK TOTALS {'PASS': 9, 'FAIL': 10}

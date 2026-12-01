@@ -1,0 +1,47 @@
+{
+  "reference": "2026-04-01",
+  "forecast_end_exclusive": "2026-04-08",
+  "observed_through_exclusive": "2026-09-01",
+  "last_event": "2026-03-31 22:10:22",
+  "label": "Experimental forecast scores; not validated earthquake probabilities",
+  "models": {
+    "regional": {
+      "threshold": 0.22793570160865784,
+      "alert": true,
+      "score": 0.3058931529521942
+    },
+    "spatial": {
+      "threshold": 0.12601784011843487,
+      "alert": true,
+      "max_cell_score": 0.21303748354370042,
+      "alert_cells": 2,
+      "top_cells": [
+        {
+          "latitude": 39.1,
+          "longitude": 28.299999999999997,
+          "score": 0.21303748354370042
+        },
+        {
+          "latitude": 39.3,
+          "longitude": 28.1,
+          "score": 0.13257972469661689
+        },
+        {
+          "latitude": 39.1,
+          "longitude": 28.1,
+          "score": 0.09373730724014494
+        },
+        {
+          "latitude": 39.3,
+          "longitude": 29.1,
+          "score": 0.08884800184040867
+        },
+        {
+          "latitude": 39.3,
+          "longitude": 28.9,
+          "score": 0.06566472352309605
+        }
+      ]
+    }
+  }
+}

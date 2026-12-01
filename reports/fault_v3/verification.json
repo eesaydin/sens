@@ -1,0 +1,189 @@
+{
+  "verified_at": "2026-09-06T18:55:07.490698+00:00",
+  "active_run": "models/fault_v3/research_20260906_final",
+  "legacy_files_unchanged": 78,
+  "tests": {
+    "count": 36,
+    "passed": true,
+    "log_sha256": "adeae8502d7ac0b31f3997093930097ddccc6d56cdf7110ec55017099af223a7"
+  },
+  "all_model_artifacts_verified": true,
+  "upstream_hashes_verified": true,
+  "promotion": {
+    "promote": false,
+    "retrospective_superiority": false,
+    "verdict": "Üstünlük gösterilemedi",
+    "prospective_validation": "pending; no automatic promotion",
+    "simulation_count": 1024,
+    "eligibility": {
+      "all_requested_years": true,
+      "all_fits_converged": true,
+      "subcritical_fits": true,
+      "past_completeness_supported": true
+    },
+    "monte_carlo_caveat": "Paired intervals are conditional on sampled forecasts; consult higher-count convergence before claiming a small gain."
+  },
+  "main_brier": {
+    "etas": 0.04135306008932737,
+    "fault-etas": 0.04139740854724511,
+    "fault-state": 0.042092698562774894,
+    "fault-state-no-gnss": 0.041864186342262404,
+    "rate": 0.042422569035531724,
+    "v2-hgb": 0.041941159242485884,
+    "v2-logistic": 0.04252189277789848
+  },
+  "temporal_normalization_relative_error": 3.4520445968411195e-07,
+  "spatial_normalization": {
+    "1": {
+      "integral": 1.0,
+      "absolute_error": 0.0
+    },
+    "2": {
+      "integral": 1.0,
+      "absolute_error": 0.0
+    },
+    "6": {
+      "integral": 0.9999999999999998,
+      "absolute_error": 2.220446049250313e-16
+    }
+  },
+  "gfz_matches": 7451,
+  "sensitivity_dates": 5,
+  "synthetic_recovery": {
+    "simulation_events": 1667,
+    "seconds": 2.6286332607269287,
+    "true_branching_ratio": 0.3,
+    "estimated_branching_ratio": 0.2839420888956836,
+    "true_background_log10_mu": -5,
+    "estimated_background_log10_mu": -5.084309916220362,
+    "fit": {
+      "upstream_commit": "097f08b69a4f06f9c38d14799dedfbd4543144e3",
+      "iterations": 6,
+      "converged": true,
+      "trace": [
+        {
+          "iteration": 1,
+          "difference": 0.8835108963241419,
+          "branching_ratio": 0.24174340273140152
+        },
+        {
+          "iteration": 2,
+          "difference": 0.32042660988942384,
+          "branching_ratio": 0.27559177675752006
+        },
+        {
+          "iteration": 3,
+          "difference": 0.07496130237534009,
+          "branching_ratio": 0.28212973403056546
+        },
+        {
+          "iteration": 4,
+          "difference": 0.017289151129954057,
+          "branching_ratio": 0.2835476913171708
+        },
+        {
+          "iteration": 5,
+          "difference": 0.003989768721250144,
+          "branching_ratio": 0.2838683737166869
+        },
+        {
+          "iteration": 6,
+          "difference": 0.0009267012626553595,
+          "branching_ratio": 0.2839420888956836
+        }
+      ],
+      "events": 1298,
+      "fit_end": "2008-05-19 00:00:00+00:00",
+      "mc": 3.1,
+      "branching_ratio": 0.2839420888956836,
+      "fixed_parameters": {
+        "omega": 0.25,
+        "log10_tau": 3.0,
+        "gamma": 1.0,
+        "rho": 1.0
+      },
+      "magnitude_caveat": "preferred reported types mixed; Mw-equivalent sensitivity required",
+      "spatial_boundary": "upstream infinite-plane offspring integral; finite context checked by sensitivity"
+    },
+    "passed": true
+  },
+  "T0": {
+    "T0": "2026-09-06T18:53:39.076899+00:00",
+    "model_sha256": "657ad5647aa1a950c5ab0f2ec4b4e5577d0754cff879aad4f8d899d6b9e09256",
+    "protocol": {
+      "schema": "fault-v3.0",
+      "seed": 42,
+      "region": [
+        26.5,
+        40.3,
+        29.6,
+        41.1
+      ],
+      "context": [
+        26.0,
+        39.8,
+        30.2,
+        41.6
+      ],
+      "section_km": 10,
+      "location_sigma_km": 5,
+      "horizons_days": [
+        7,
+        30
+      ],
+      "target_magnitude": 4.0,
+      "magnitude_definition": "AFAD preferred reported magnitude, type retained; not necessarily Mw",
+      "reference_stride_days": 7,
+      "simulation_count": 1024,
+      "primary_metric": "regional Brier, reported M>=4, 7 days",
+      "development": [
+        2015,
+        2016,
+        2017
+      ],
+      "evaluation_years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bootstrap_block_days": [
+        90,
+        30,
+        180
+      ],
+      "bootstrap_repeats": 1000,
+      "gnss_min_90day_coverage": 0.8,
+      "gnss_max_age_days": 30,
+      "mode": "retrospective_reconstruction",
+      "promote": false,
+      "limits": {
+        "em_iterations": 40,
+        "simulation_event_cap": 2000000
+      },
+      "sources": {
+        "efsm": "https://seismofaults.eu/efsm20data",
+        "ipgp": "https://www.ipgp.fr/~delorme/marmara.php",
+        "gfz": "https://doi.org/10.5880/GFZ.4.2.2023.002",
+        "gnss": "https://geodesy.unr.edu/PlugNPlayPortal.php",
+        "etas_commit": "097f08b69a4f06f9c38d14799dedfbd4543144e3"
+      }
+    },
+    "promote": false
+  },
+  "delivery_source_sha256": "0ed2e95ca288e4e9a170aef6eaa96f71988274477e4fd3db75c577310039170b",
+  "limits": [
+    "Research only; neither comparator superiority is established at 95%.",
+    "Historical availability is reconstructed; GNSS final product delay is assumed.",
+    "Geometry and state extensions use posterior responsibilities after standard ETAS fitting, not joint full inversion.",
+    "5/20km mesh and 2/10km location sensitivity refits cover five fixed dates, not full annual ranking.",
+    "CSEP-style count/space/magnitude diagnostics are not pyCSEP certification.",
+    "Information gain per event is event-normalized binary log-score, not continuous space-time point-process likelihood.",
+    "Monte Carlo intervals measure sampling error, not total epistemic uncertainty."
+  ]
+}

@@ -1,0 +1,53 @@
+# --- Python -----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Virtual environments ---------------------------------------------------
+.venv/
+venv/
+ENV/
+env/
+
+# --- IDE & OS ---------------------------------------------------------------
+.DS_Store
+.idea/
+.vscode/
+
+# --- Data (not redistributed; see data/README.md) ---------------------------
+/data/*
+!/data/README.md
+
+# --- Model artifacts (regenerable; see models/README.md) --------------------
+# Everything under models/ is ignored except the README and the single
+# prospective forecast record evaluated in reports/t0_evaluation_2026-10-31/.
+/models/**
+!/models/**/
+!/models/README.md
+!/models/fault_v3/research_20260906_final/T0.json
+!/models/fault_v3/research_20260906_final/forecasts/*.json
+
+# --- Generated outputs ------------------------------------------------------
+/logs/
+*.log
+!/reports/audit_2026-09-06/execution.log
+*.zip
+*.npy
+*.npz
+*.joblib
+*.keras
+*.pkl
+*.png
+*.html
+/reports/fault_v3/current/report_data.json
+/reports/model_upgrade_2026-09-06/verification.json
+
+# --- Vendored ETAS: example data not needed by this project -----------------
+/vendor/etas/input_data/
+/vendor/etas/etas/oef/data/

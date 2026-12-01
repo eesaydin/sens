@@ -1,0 +1,17 @@
+{
+  "commit": "097f08b69a4f06f9c38d14799dedfbd4543144e3",
+  "repository": "https://github.com/lmizrahi/etas",
+  "license": "MIT",
+  "hashes": {
+    "etas/simulation.py": "70695f9dacf54aeb2f0b29358d589cf1a0a24e2c1d3ca9f360cc6c12921d6335",
+    "etas/inversion.py": "32f92c33246dd604eb2f0eb18777c15a5c48d06d3b00696f6d68be02966660bf",
+    "etas/evaluation.py": "13daea14fa5992c69e5455cd4cd70294a5c9e9e29ec08d74e47b6e8c4a23b63d",
+    "etas/download.py": "67b783f667273626aafb4777c9d6c5d54f7e9c490ba4758ea7f64543d64f9786",
+    "etas/__init__.py": "feba7bd0c01e28c44f92761d16291dfc145ba50e4dad84c16a18168c031feee0",
+    "etas/mc_b_est.py": "26f410315771835d3437cebec61035229772a656f0a1f9ef0a054f4ba5e9a734",
+    "etas/plots.py": "af28b57a6da5469df9d1954331ffaafa79a8bfa9b344e5e150a5a3b69b5a418b",
+    "etas/oef/__init__.py": "e8d637c5d5daa93abbe3d8805f9ba5228a976cc01c89adee3efb91f1fbe69536",
+    "etas/oef/entrypoint.py": "275e715e087d24a3d5f72f1d43e8d75396ce18169a878e72f34aa1d7391ac5fb",
+    "LICENSE": "9aee57d64d972076bd3427b4a0adf67a447bf272b77c3f9b43b72972904425c1"
+  }
+}
